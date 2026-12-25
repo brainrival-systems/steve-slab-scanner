@@ -1,0 +1,123 @@
+[
+ {
+  "card_id": "base1-58",
+  "name": "Pikachu",
+  "year": "1999",
+  "set": "Base Set",
+  "printing": "unlimited",
+  "rarity": "Common",
+  "number": "58",
+  "set_total": 102,
+  "score": 4.6,
+  "raw": {
+   "usd": 4.53,
+   "kind": "market"
+  },
+  "graded": {
+   "psa10": {
+    "usd": 620.0
+   }
+  },
+  "image": "https://assets.tcgdex.net/en/base/base1/58"
+ },
+ {
+  "card_id": "base1-4",
+  "name": "Charizard",
+  "year": "1999",
+  "set": "Base Set",
+  "printing": "unlimited",
+  "rarity": "Holo Rare",
+  "number": "4",
+  "set_total": 102,
+  "score": 8.5,
+  "raw": {
+   "usd": 1019.67,
+   "kind": "market"
+  },
+  "graded": {},
+  "image": "https://assets.tcgdex.net/en/base/base1/4"
+ },
+ {
+  "card_id": "gym1-14",
+  "name": "Sabrina's Gengar",
+  "year": "2000",
+  "set": "Gym Heroes",
+  "printing": "unlimited",
+  "rarity": "Holo Rare",
+  "number": "14",
+  "set_total": 132,
+  "score": 8.3,
+  "raw": {
+   "usd": 583.66,
+   "kind": "market"
+  },
+  "graded": {
+   "grade9": {
+    "usd": 1293.63
+   },
+   "psa10": {
+    "usd": 16246.88
+   }
+  },
+  "image": "https://assets.tcgdex.net/en/gym/gym1/14"
+ },
+ {
+  "card_id": "neo1-9",
+  "name": "Lugia",
+  "year": "2000",
+  "set": "Neo Genesis",
+  "printing": "unlimited",
+  "rarity": "Holo Rare",
+  "number": "9",
+  "set_total": 111,
+  "score": 8.3,
+  "raw": {
+   "usd": 675.66,
+   "kind": "market"
+  },
+  "graded": {},
+  "image": "https://assets.tcgdex.net/en/neo/neo1/9"
+ },
+ {
+  "card_id": "swsh7-215",
+  "name": "Umbreon VMAX",
+  "year": "2021",
+  "set": "Evolving Skies",
+  "printing": "holo",
+  "rarity": "Secret Rare",
+  "number": "215",
+  "set_total": 203,
+  "score": 8.7,
+  "raw": {
+   "usd": 2069.14,
+   "kind": "market"
+  },
+  "graded": {
+   "psa10": {
+    "usd": 3524.78
+   }
+  },
+  "image": "https://assets.tcgdex.net/en/swsh/swsh7/215"
+ },
+ {
+  "card_id": "sv03.5-199",
+  "name": "Charizard ex",
+  "year": "2023",
+  "set": "151",
+  "printing": "holo",
+  "rarity": "Special illustration rare",
+  "number": "199",
+  "set_total": 165,
+  "score": 7.8,
+  "raw": {
+   "usd": 301.39,
+   "kind": "market"
+  },
+  "graded": {
+   "psa10": {
+    "usd": 1076.0
+   }
+  },
+  "image": "https://assets.tcgdex.net/en/sv/sv03.5/199"
+ }
+]

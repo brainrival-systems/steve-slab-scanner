@@ -1,0 +1,184 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Card overlay</title><style>
+html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden}
+iframe{position:absolute;left:0;top:0;width:800px;height:800px;border:0;background:transparent;transform-origin:0 0;visibility:hidden;pointer-events:none;z-index:5}
+/* The stream info layers: the pack being opened, the running total, the last pulls, the top pulls. Drawn for a 1920x1080 picture and scaled to fit.
+   An upright picture gets its own arrangement (.tall). Each layer is switched on and off from the control panel. */
+#info{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none;overflow:hidden;font-family:"Avenir Next Condensed",sans-serif;color:#f6f1e3;-webkit-font-smoothing:antialiased;
+  --ink:#14110f;--paper:#f6f1e3;--yellow:#ffd21f;--red:#e3262e;--dim:rgba(246,241,227,.66);--ease:cubic-bezier(.16,1,.3,1)}
+:where(#info) *{box-sizing:border-box;margin:0;padding:0}
+:where(#info) b{font-weight:inherit}:where(#info) i,:where(#info) em{font-style:normal}
+.din{font-family:"DIN Condensed";font-weight:700}
+.plate{position:absolute;top:40px;height:136px;display:flex;background:var(--ink);box-shadow:0 12px 28px rgba(0,0,0,.4),0 2px 6px rgba(0,0,0,.32);transition:transform .55s var(--ease)}
+#pack{left:0;border-radius:0 16px 16px 0;overflow:hidden;transform:translateX(-104%)}
+#totals{right:0;border-radius:16px 0 0 16px;overflow:hidden;transform:translateX(104%)}
+#pack.on,#totals.on{transform:none}
+.hero{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1px 24px 0}
+.hero span{font-weight:800;font-size:18px;letter-spacing:.08em;line-height:1;white-space:nowrap}
+.hero b{font-family:"DIN Condensed";font-weight:700;font-size:82px;line-height:.8;padding-top:14px;margin-bottom:1px;letter-spacing:-1px;white-space:nowrap}
+.hero i{font-weight:800;font-size:16px;letter-spacing:.08em;line-height:1;white-space:nowrap;opacity:.7;margin-top:1px}
+#pack .hero{background:var(--paper);color:var(--ink);min-width:150px}
+#totals .hero{background:var(--yellow);color:var(--ink);width:262px}
+.body{display:flex;flex-direction:column;justify-content:space-between;padding:16px 24px 15px 20px;width:384px}
+#totals .body{width:428px}
+.l1{display:flex;align-items:center;gap:10px;height:30px;white-space:nowrap}
+.l1 .ttl{font-weight:800;font-size:28px;line-height:1;letter-spacing:.01em;text-transform:uppercase;transform-origin:left center;padding-top:2px}
+.tag{flex:none;font-weight:800;font-size:16px;line-height:1;padding:5px 8px 4px;border-radius:4px;background:var(--red);color:#fff;letter-spacing:.03em}
+.tag.live{display:flex;align-items:center;gap:6px}.tag.live:before{content:"";width:8px;height:8px;border-radius:50%;background:#fff}
+#pips{display:flex;align-items:center;gap:var(--g,6px);height:26px}
+#pips svg{width:var(--s,22px);height:var(--s,22px);flex:none;fill:var(--paper)}
+#pips svg.none{fill:none;stroke:rgba(246,241,227,.34);stroke-width:2.4}
+#pips svg.holo{fill:var(--yellow);filter:drop-shadow(0 0 5px rgba(255,210,31,.75))}
+#pips svg.pop{animation:pop .5s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{0%{transform:scale(0)}100%{transform:scale(1)}}
+.l3{display:flex;align-items:flex-end;gap:10px;height:34px;white-space:nowrap}
+.l3 span{font-weight:800;font-size:17px;letter-spacing:.07em;line-height:1;color:var(--dim);padding-bottom:5px}
+.l3 .din{font-size:45px;line-height:.78;color:var(--yellow);letter-spacing:-.3px;position:relative;top:5px}
+.l3 em{margin-left:auto;font-weight:800;font-size:17px;letter-spacing:.07em;line-height:1;color:var(--dim);padding-bottom:5px}
+#totals .l2{font-weight:700;font-size:22px;line-height:1;letter-spacing:.04em;color:var(--paper);white-space:nowrap}
+#totals .l2 u{text-decoration:none;color:var(--dim);padding:0 7px}
+#best{border-radius:5px;margin:0 -7px;padding:0 7px}
+#bestname{flex:none;font-weight:800;font-size:23px;line-height:1;padding-bottom:3px;text-transform:uppercase;letter-spacing:.01em;transform-origin:left center}
+#best .din{margin-left:auto;font-size:38px;top:4px}
+#best.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%,35%{background:var(--yellow);color:var(--ink)}100%{background:transparent}}
+#best.flash span,#best.flash .din{animation:flashink 1.6s ease-out}
+@keyframes flashink{0%,35%{color:var(--ink)}}
+/* the last pulls, along the bottom */
+#strip{position:absolute;left:0;bottom:36px;height:142px;display:flex;border-radius:0 16px 16px 0;overflow:hidden;background:rgba(20,17,15,.93);box-shadow:0 12px 28px rgba(0,0,0,.4),0 2px 6px rgba(0,0,0,.32);transform:translateX(-104%);transition:transform .55s var(--ease),width .4s var(--ease)}
+#strip.on{transform:none}
+#strip .head{flex:none;width:112px;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:27px;line-height:.98;letter-spacing:.04em;z-index:2}
+#strip .head small{font-size:15.5px;letter-spacing:.07em;opacity:.7;margin-top:7px;font-weight:800}
+#tiles{position:relative;height:100%;transition:width .4s var(--ease)}
+.tile{position:absolute;left:14px;top:11px;width:84px;height:120px;transition:transform .5s var(--ease),opacity .5s ease}
+.tile img{display:block;width:84px;height:116px;border-radius:5px;object-fit:cover;background:#2a2521;box-shadow:0 2px 6px rgba(0,0,0,.5)}
+.tile s{position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);text-decoration:none;font-weight:800;font-size:17px;line-height:1;padding:4px 7px 3px;border-radius:4px;background:var(--ink);color:var(--paper);white-space:nowrap;box-shadow:0 0 0 2px rgba(246,241,227,.9)}
+.tile.hot s{background:var(--yellow);color:var(--ink);box-shadow:0 0 0 2px var(--ink)}
+.tile.new img{box-shadow:0 0 0 3px var(--yellow),0 2px 8px rgba(0,0,0,.5)}
+/* the top pulls, on the right. It steps aside while a slab is on screen. */
+#board{position:absolute;right:0;top:196px;width:596px;border-radius:16px 0 0 16px;overflow:hidden;background:var(--ink);box-shadow:0 12px 28px rgba(0,0,0,.4),0 2px 6px rgba(0,0,0,.32);transform:translateX(104%);transition:transform .55s var(--ease)}
+#board.on{transform:none}
+#board .cap{height:58px;background:var(--paper);color:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:3px 22px 0 24px;font-weight:800;font-size:30px;letter-spacing:.04em;white-space:nowrap}
+#board .cap small{font-size:17px;letter-spacing:.08em;opacity:.7;font-weight:800}
+.hit{display:flex;align-items:center;gap:15px;height:104px;padding:0 22px 0 18px;border-bottom:1px solid rgba(246,241,227,.13)}
+.hit .rk{flex:none;width:30px;text-align:center;font-family:"DIN Condensed";font-weight:700;font-size:44px;line-height:.8;padding-top:9px;color:var(--dim)}
+.hit:first-of-type .rk{color:var(--yellow)}
+.hit img{flex:none;width:62px;height:86px;border-radius:4px;object-fit:cover;background:#2a2521;box-shadow:0 2px 6px rgba(0,0,0,.5)}
+.hit .who{flex:1;min-width:0}
+.hit .who b{display:block;font-weight:800;font-size:27px;line-height:1.05;white-space:nowrap;transform-origin:left center}
+.hit .who span{display:block;font-weight:600;font-size:18.5px;line-height:1.1;color:var(--dim);white-space:nowrap;margin-top:3px}
+.hit .val{flex:none;text-align:right}
+.hit .val b{display:block;font-family:"DIN Condensed";font-weight:700;font-size:52px;line-height:.8;padding-top:9px;color:var(--yellow);letter-spacing:-.4px;white-space:nowrap}
+.hit .val span{display:block;font-weight:800;font-size:16px;letter-spacing:.05em;color:var(--paper);white-space:nowrap;margin-top:2px}
+.hit .val span u{text-decoration:none;color:var(--dim)}
+#bars{display:flex;align-items:flex-end;gap:8px;height:128px;padding:12px 22px 12px 24px}
+#bars .lab{flex:none;align-self:center;font-weight:800;font-size:17px;line-height:1.1;letter-spacing:.07em;color:var(--dim);margin-right:8px}
+.bar{flex:1;min-width:0;max-width:64px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar em{font-weight:800;font-size:15.5px;line-height:1;color:var(--paper);white-space:nowrap;margin-bottom:4px}
+.bar i{display:block;width:100%;border-radius:3px 3px 0 0;background:var(--paper);min-height:5px}
+.bar.top i{background:var(--yellow)}.bar.top em{color:var(--yellow)}
+.bar u{text-decoration:none;font-weight:800;font-size:15.5px;line-height:1;color:var(--dim);margin-top:5px}
+/* upright picture: the two plates stack at the top */
+#info.tall .plate{top:60px}#info.tall #totals{top:210px}#info.tall #board{top:376px}#info.tall #strip{bottom:30px}
+</style></head><body>
+<div id="info">
+ <div id="pack" class="plate"><div class="hero"><span>PACK</span><b id="pk">1</b><i id="pkof"></i></div>
+  <div class="body"><div class="l1"><span class="ttl" id="pktitle"></span><span class="tag" id="pkfirst">1ST EDITION</span></div><div id="pips"></div>
+   <div class="l3"><span>THIS PACK</span><b class="din" id="pkusd">$0</b><em id="pkcount"></em></div></div></div>
+ <div id="totals" class="plate"><div class="body"><div class="l1"><span class="ttl" id="who"></span><span class="tag live">LIVE</span></div><div class="l2" id="counts"></div>
+   <div class="l3" id="best"><span>BEST PULL</span><b id="bestname"></b><b class="din" id="bestusd"></b></div></div>
+  <div class="hero"><span>PULLED SO FAR</span><b id="total">$0</b><i>RAW VALUE</i></div></div>
+ <div id="strip"><div class="head">LAST<br>PULLS<small id="stripn"></small></div><div id="tiles"></div></div>
+ <div id="board"><div class="cap">TOP PULLS<small id="boardsub"></small></div><div id="hits"></div><div id="bars"></div></div>
+</div>
+<!-- The slab itself is tools/graphic.html, the same file the edited videos use. Two copies, so one can leave while the next arrives. -->
+<iframe src="/graphic.html"></iframe><iframe src="/graphic.html"></iframe>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// ?show=pack,totals makes this page draw just those layers, always on: for people who would rather have each layer as its own OBS source and switch it in OBS. Add "slab" to keep the slab in that page too.
+const ONLY=(q=>q?new Set(q.split(',')):null)(new URLSearchParams(location.search).get('show')),SLAB=!ONLY||ONLY.has('slab');
+const slots=[...document.querySelectorAll('iframe')].map(f=>({f,on:null}));
+const ready=Promise.all(slots.map(s=>new Promise(r=>{const ok=()=>s.f.contentWindow&&s.f.contentWindow.setCard;ok()?r():s.f.addEventListener('load',r)})));
+const keep=new Map(),busy=new Map();let ws;
+function place(s,side){const W=innerWidth,H=innerHeight;let z,x,y;
+  if(W>=H){z=H/1080;x=side==='right'?W-800*z:0;y=(H-800*z)/2}   // wide picture: the same spot as the edited videos
+  else{z=W/1080;x=side==='right'?W-800*z:0;y=H*.94-800*z}       // upright picture: lower part of the screen
+  s.f.style.transform=`translate(${x}px,${y}px) scale(${z})`}
+// The first slab a browser ever draws makes it stall for a second while it prepares. So draw one at load, too faint to see.
+async function warm(m){await ready;
+  for(const s of slots){if(s.on)continue;const w=s.f.contentWindow;s.warming=true;
+    try{await w.setCard({...m.card,side:'left'})}catch(e){s.warming=false;continue}
+    if(s.warming){place(s,'left');s.f.style.opacity='0.01';s.f.style.visibility='visible';const t0=performance.now(),D=1.5;
+      await new Promise(r=>{const step=now=>{const t=(now-t0)/1000;if(t>=D||!s.warming)return r();w.seek(t,D);requestAnimationFrame(step)};requestAnimationFrame(step)})}
+    if(s.warming){s.f.style.visibility='hidden';s.f.style.opacity='';s.warming=false}}
+  if(ws.readyState===1)ws.send(JSON.stringify({type:'warmed'}))}
+async function show(m){await ready;
+  const s=slots.find(s=>!s.on&&!s.warming)||slots.find(s=>!s.on)||slots.reduce((a,b)=>a.on.t0<b.on.t0?a:b),on=s.on={id:m.id,t0:0,D:m.dur,loading:true};s.warming=false;s.f.style.opacity='';
+  try{await s.f.contentWindow.setCard({...m.card,side:m.side})}catch(e){if(s.on===on)s.on=null;return}
+  if(s.on!==on)return;
+  place(s,m.side);on.t0=performance.now();on.loading=false;s.f.contentWindow.seek(0,on.D);s.f.style.visibility='visible';
+  if(ws.readyState===1)ws.send(JSON.stringify({type:'shown',id:m.id,t:Date.now(),w:innerWidth,h:innerHeight}))}
+function tick(now){for(const s of slots){const o=s.on;if(!o||o.loading)continue;const t=(now-o.t0)/1000;
+  if(t>=o.D){s.f.style.visibility='hidden';s.on=null}else s.f.contentWindow.seek(t,o.D)}
+  let on=false;for(const[k,b]of busy){if(b.end<=now)busy.delete(k);else on=true}
+  if(on!==slabOn){slabOn=on;layers()}
+  requestAnimationFrame(tick)}
+
+// ---- the stream info layers ----
+const money=v=>v==null?'–':v===0?'$0':v>=100?'$'+Math.round(v).toLocaleString('en-US'):'$'+v.toFixed(2),whole=v=>'$'+Math.round(v).toLocaleString('en-US');
+const only=c=>c.usd==null&&(c.g9?['GRADE 9',c.g9]:c.psa10?['PSA 10',c.psa10]:null);  // no ungraded price: show a graded one, always with its label
+const fit=(el,w)=>{el.style.transform='none';el.style.marginRight='';const n=el.scrollWidth,r=Math.max(w/n,.6);if(r<1){el.style.transform=`scaleX(${r})`;el.style.marginRight=-(n*(1-r))+'px'}};  // squeeze a long name, and pull what follows back in
+const SYM={c:'<circle cx="12" cy="12" r="8.6"/>',u:'<path d="M12 2.2 20.6 12 12 21.8 3.4 12z"/>',r:'<path d="M12 1.6l3.2 6.7 7.3.9-5.4 5.1 1.4 7.3L12 18l-6.5 3.6 1.4-7.3-5.4-5.1 7.3-.9z"/>'};
+const HOLO=/holo|secret|ultra|illustration|double|hyper|shiny|ace/i,sym=r=>/uncommon/i.test(r)?'u':/common/i.test(r)||!r?'c':'r';
+const info=$('#info'),LAYER={pack:$('#pack'),totals:$('#totals'),strip:$('#strip'),board:$('#board')},tiles=new Map(),tw=new Map();
+let SS=null,slabOn=false,lastN=-1,bestN=null,cap=10,pend=0;
+function count(el,to,fmt){const k=el.id,old=tw.get(k)||{v:to,raf:0};cancelAnimationFrame(old.raf);const from=old.v,t0=performance.now(),st={v:from,raf:0};tw.set(k,st);
+  if(from===to||document.hidden){st.v=to;el.textContent=fmt(to);return}
+  const step=now=>{const x=Math.min(1,(now-t0)/650),e=1-Math.pow(1-x,3);st.v=from+(to-from)*e;el.textContent=fmt(x<1?st.v:to);if(x<1)st.raf=requestAnimationFrame(step);else st.v=to};st.raf=requestAnimationFrame(step)}
+function size(el,text,max,room){const u=[...text].reduce((a,c)=>a+(c===','||c==='.'?.5:1),0);el.style.fontSize=Math.min(max,Math.floor(room/(u*.405)))+'px'}
+function layers(){if(!SS)return;for(const k in LAYER){let on=ONLY?ONLY.has(k):!!SS.layers[k];if(k==='board'&&slabOn&&SLAB)on=false;LAYER[k].classList.toggle('on',on)}}
+function layout(){const W=innerWidth,H=innerHeight,tall=H>W,z=tall?W/1080:Math.min(W/1920,H/1080);info.style.width=W/z+'px';info.style.height=H/z+'px';info.style.transform=`scale(${z})`;info.className=tall?'tall':'';
+  cap=Math.max(3,Math.min(10,Math.floor((W/z-112-150)/94)));if(SS)draw(SS,true)}
+function draw(m,still){SS=m;const p=m.pack,t=m.totals,fresh=!still&&lastN>=0;
+  // the pack being opened
+  $('#pk').textContent=p.n;$('#pk').style.fontSize=p.n>99?'66px':'';$('#pkof').textContent=p.of?'OF '+p.of:'';$('#pkof').style.display=p.of?'':'none';
+  $('#pktitle').textContent=p.title||'PACK OPENING';$('#pkfirst').style.display=p.first?'':'none';fit($('#pktitle'),340-(p.first?$('#pkfirst').offsetWidth+10:0));
+  const n=Math.max(p.size||0,p.cards.length),s=n>12?Math.max(8,Math.floor((340-(n-1)*4)/n)):22;$('#pips').style.setProperty('--s',s+'px');$('#pips').style.setProperty('--g',n>12?'4px':'6px');
+  $('#pips').innerHTML=Array.from({length:n},(_,i)=>{const c=p.cards[i];return c?`<svg viewBox="0 0 24 24" class="${HOLO.test(c.rarity)?'holo':''}${fresh&&c.n>lastN?' pop':''}">${SYM[sym(c.rarity)]}</svg>`:`<svg viewBox="0 0 24 24" class="none">${SYM.c}</svg>`}).join('');
+  count($('#pkusd'),p.usd,money);$('#pkcount').textContent=p.size?`${Math.min(p.cards.length,99)} OF ${p.size}`:p.cards.length===1?'1 CARD':p.cards.length+' CARDS';
+  // the running total
+  $('#who').textContent=m.name||'PACK OPENING';fit($('#who'),384-$('#totals .tag').offsetWidth-10);
+  $('#counts').innerHTML=`${t.cards} ${t.cards===1?'CARD':'CARDS'}<u>·</u>${t.packs} ${t.packs===1?'PACK':'PACKS'}`;
+  size($('#total'),whole(t.usd),82,206);count($('#total'),t.usd,whole);
+  const b=t.best;$('#best').style.visibility=b?'visible':'hidden';
+  if(b){$('#bestname').textContent=b.name;$('#bestusd').textContent=only(b)?only(b)[0]+' '+money(only(b)[1]):money(b.usd);fit($('#bestname'),384-$('#best span').offsetWidth-$('#bestusd').offsetWidth-24);
+    if(fresh&&bestN!==null&&b.n!==bestN){const e=$('#best');e.classList.remove('flash');void e.offsetWidth;e.classList.add('flash')}bestN=b.n}else bestN=0;
+  // the last pulls: newest next to the label, older ones slide right and drop off the end
+  const want=m.recent.slice(0,cap),ids=new Set(want.map(c=>c.n));$('#tiles').style.width=(want.length?want.length*94+18:0)+'px';$('#stripn').textContent=t.cards?t.cards+(t.cards===1?' CARD':' CARDS'):'';
+  for(const[k,e]of tiles)if(!ids.has(k)){tiles.delete(k);e.style.opacity=0;setTimeout(()=>e.remove(),520)}
+  want.forEach((c,i)=>{let e=tiles.get(c.n);const x=`translateX(${i*94}px)`;
+    if(!e){e=document.createElement('div');e.innerHTML=`<img src="/thumb/${encodeURIComponent(c.card_id)}" alt=""><s>${money(c.usd)}</s>`;tiles.set(c.n,e);$('#tiles').appendChild(e);
+      e.style.transition='none';e.style.transform=fresh&&i===0?'translateX(-110px)':x;e.style.opacity=fresh&&i===0?0:1;void e.offsetWidth;e.style.transition=''}
+    e.className='tile'+(c.usd>=100||c.usd==null&&(c.g9>=800||c.psa10>=1e4)?' hot':'')+(i===0?' new':'');e.style.transform=x;e.style.opacity=i>=cap-3?(1-.22*(i-(cap-4))).toFixed(2):1;e.style.zIndex=cap-i});
+  // the top pulls
+  $('#boardsub').textContent=`${whole(t.usd)} RAW · ${t.cards} ${t.cards===1?'CARD':'CARDS'}`;
+  $('#hits').innerHTML=m.top.map((c,i)=>`<div class="hit"><div class="rk">${i+1}</div><img src="/thumb/${encodeURIComponent(c.card_id)}" alt=""><div class="who"><b>${esc(c.name)}</b><span>${esc(c.rarity||'')}${c.rarity?' · ':''}${esc(c.number)}${c.set_total?'/'+c.set_total:''} · Pack ${c.pack}</span></div>
+    <div class="val"><b>${only(c)?money(only(c)[1]):money(c.usd)}</b>${only(c)?`<span><u>${only(c)[0]}</u>${c.g9&&c.psa10?` · <u>PSA 10</u> ${money(c.psa10)}`:''}</span>`:c.psa10?`<span><u>PSA 10</u> ${money(c.psa10)}</span>`:c.g9?`<span><u>GRADE 9</u> ${money(c.g9)}</span>`:''}</div></div>`).join('')||'<div class="hit"><div class="who"><span>No cards yet.</span></div></div>';
+  document.querySelectorAll('.hit .who b').forEach(e=>fit(e,e.parentNode.clientWidth));
+  const mx=Math.max(1,...m.packs.map(x=>x.usd));$('#bars').innerHTML=m.packs.length?'<div class="lab">PACK<br>BY PACK</div>'+m.packs.map(x=>`<div class="bar${x.usd===mx&&m.packs.length>1?' top':''}"><em>${whole(x.usd)}</em><i style="height:${Math.round(58*x.usd/mx)}px"></i><u>${x.n}</u></div>`).join(''):'';$('#bars').style.display=m.packs.length?'':'none';
+  lastN=Math.max(0,...m.recent.map(c=>c.n),...p.cards.map(c=>c.n));layers()}
+function session(m){clearTimeout(pend);if(m.after&&SS)pend=setTimeout(()=>draw(m),m.after*1000);else draw(m,!SS)}  // a card's numbers land with its slab, a moment after it starts
+addEventListener('resize',layout);layout();
+
+requestAnimationFrame(tick);
+function connect(){ws=new WebSocket(`ws://${location.host}/ws/overlay`);
+  ws.onmessage=e=>{const m=JSON.parse(e.data),now=performance.now();
+    if(m.type==='session')return session(m);
+    if(m.type==='show')busy.set(m.id,{t0:now,end:now+m.dur*1000});else if(m.type==='dur'&&busy.has(m.id))busy.get(m.id).end=busy.get(m.id).t0+m.dur*1000;else if(m.type==='hide')for(const b of busy.values())b.end=Math.min(b.end,now+340);  // is a slab on screen? (kept even by a page that draws no slab)
+    if(!SLAB)return;
+    if(m.type==='show')show(m);else if(m.type==='warm')warm(m);
+    else if(m.type==='dur'){const s=slots.find(s=>s.on&&s.on.id===m.id);if(s&&!s.on.loading)s.on.D=Math.max(m.dur,(performance.now()-s.on.t0)/1000+.05);else if(s)s.on.D=m.dur}
+    else if(m.type==='prep'&&!keep.has(m.art)){const i=new Image();i.src=m.art;i.decode().catch(()=>{});keep.set(m.art,i);if(keep.size>12)keep.delete(keep.keys().next().value)}
+    else if(m.type==='hide')for(const s of slots)if(s.on&&!s.on.loading)s.on.D=Math.min(s.on.D,(performance.now()-s.on.t0)/1000+.34)};
+  ws.onclose=()=>setTimeout(connect,1000)}
+connect();
+</script></body></html>

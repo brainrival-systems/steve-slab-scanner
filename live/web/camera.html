@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Test video (stands in for the card camera)</title><style>
+html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}video{width:100%;height:100%;object-fit:contain;display:block}
+#tc{position:absolute;left:8px;bottom:6px;font:600 20px Menlo,monospace;color:#fff;background:rgba(0,0,0,.6);padding:2px 6px;display:none}
+</style></head><body><video id="v" muted playsinline preload="auto"></video><div id="tc"></div>
+<script>
+// Plays a recorded video as if it were the live camera, and hands the helper about 15 pictures a second.
+// ?full=1 plays the whole video, ?start=219&end=248 one stretch, ?tc=1 shows the video time (for testing).
+const v=document.getElementById('v'),tc=document.getElementById('tc'),q=new URLSearchParams(location.search);
+(async()=>{const cfg=await(await fetch('/feed.json')).json();if(!cfg.src)return;
+  let segs=q.get('start')?[[+q.get('start'),+(q.get('end')||1e9)]]:q.get('full')||!cfg.segments?[[0,1e9]]:cfg.segments,i=0,ws,busy=false,last=0;
+  const gap=1000/(cfg.fps||15),cv=document.createElement('canvas'),cx=cv.getContext('2d',{alpha:false});cv.width=cfg.width||1920;cv.height=cfg.height||1080;
+  if(q.get('tc'))tc.style.display='block';
+  const next=()=>{i=(i+1)%segs.length;v.currentTime=segs[i][0];v.play()};
+  v.src=cfg.src;v.addEventListener('loadedmetadata',()=>{v.currentTime=segs[0][0];v.play()},{once:true});v.addEventListener('ended',next);
+  (function connect(){ws=new WebSocket(`ws://${location.host}/ws/frames`);ws.onclose=e=>setTimeout(connect,e.code===4002?3000:1000)})();  // 4002: another window is the camera, keep standing by
+  const grab=(now,meta)=>{
+    if(q.get('tc'))tc.textContent=meta.mediaTime.toFixed(2);
+    if(!v.seeking&&meta.mediaTime>=segs[i][1])next();
+    else if(!busy&&!v.seeking&&now-last>=gap-4&&ws.readyState===1&&ws.bufferedAmount<3e6){last=now;busy=true;
+      cx.drawImage(v,0,0,cv.width,cv.height);const head=new DataView(new ArrayBuffer(16));head.setFloat64(0,Date.now(),true);head.setFloat64(8,meta.mediaTime,true);
+      cv.toBlob(b=>{busy=false;if(b&&ws.readyState===1)ws.send(new Blob([head,b]))},'image/jpeg',cfg.quality||.85)}
+    v.requestVideoFrameCallback(grab)};
+  v.requestVideoFrameCallback(grab)})();
+</script></body></html>

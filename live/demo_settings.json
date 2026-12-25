@@ -1,0 +1,10 @@
+{
+ "auto": true,
+ "min_usd": 0.0,
+ "printing": "1st",
+ "focus": [
+  "gym1"
+ ],
+ "only": true,
+ "source": "Test video (stands in for the card camera)"
+}

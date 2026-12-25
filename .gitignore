@@ -1,0 +1,31 @@
+# big or private: not for a repository
+cache/
+videos/
+live/phone/
+live/logs/
+live/recordings/
+live/settings.json
+live/session.json
+config/keys.env
+__pycache__/
+*.mkv
+live/webcam_settings.json
+live/webcam_session.json
+
+# added 25 Dec 2026, when this folder went on GitHub
+*.mp4
+*.mov
+*.env
+.env*
+*.key
+*.crt
+*.pem
+.DS_Store
+# copies of this Mac's own OBS settings
+live/obs_backup/
+live/obs_previous_selection.json
+# its own repository (live-card-overlay), made by share/make.py
+share/repo/
+# built by hosted/make.py, and the private link key
+hosted/site/
+hosted/private/

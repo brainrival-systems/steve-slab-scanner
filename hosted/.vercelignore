@@ -1,0 +1,15 @@
+# make.py only puts what is needed in this folder. This is the second lock: these never go up, whatever happens.
+live/phone/
+live/logs/
+config/keys.env
+*.env
+.env*
+*.key
+*.crt
+*.cer
+*.pem
+*.jsonl
+*.mp4
+*.mov
+link.json
+__pycache__/

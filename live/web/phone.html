@@ -1,0 +1,322 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#14110f">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Steve Cards">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<title>Steve Cards</title><style>
+:root{--ink:#14110f;--panel:#1f1b18;--line:#3a332d;--paper:#f6f1e3;--dim:#b3a998;--yellow:#ffd21f;--red:#e3262e;--green:#49c46b;
+  --st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);
+  --cond:"Avenir Next Condensed","sans-serif-condensed","Roboto Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--ink);color:var(--paper);font:15px/1.38 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Roboto,Arial,sans-serif;overflow:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button,input{font:inherit;color:inherit}button{cursor:pointer;-webkit-user-select:none;user-select:none}[hidden]{display:none!important}
+button:focus-visible,input:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+#app{position:fixed;inset:0;display:flex;flex-direction:column}#side{display:flex;flex-direction:column;flex:none}
+/* camera */
+#cam{position:relative;flex:1 1 0;min-height:0;background:#000;overflow:hidden}
+#cam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+#marks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#top{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;gap:8px;padding:calc(var(--st) + 8px) calc(var(--sr) + 10px) 20px calc(var(--sl) + 10px);background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,0))}
+#pill{display:flex;align-items:center;gap:7px;height:32px;padding:0 13px 0 11px;border-radius:999px;background:rgba(20,17,15,.66);font-weight:700;font-size:13px;white-space:nowrap}
+#pill i{width:9px;height:9px;border-radius:50%;background:var(--dim);flex:none}#pill.live i{background:var(--green)}#pill.bad i{background:var(--red)}#pill.wait i{background:var(--yellow)}
+.sp{flex:1}
+.ib{width:42px;height:42px;border-radius:50%;border:0;background:rgba(20,17,15,.66);display:grid;place-items:center;padding:0;flex:none;position:relative}
+.ib svg{width:21px;height:21px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ib.on{background:var(--yellow)}.ib.on svg{stroke:var(--ink)}.ib .dot{position:absolute;right:7px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--yellow);border:2px solid #14110f}
+#bTorch{position:absolute;right:calc(var(--sr) + 10px);bottom:10px}
+#camoff{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:calc(var(--st) + 58px) 26px 14px;background:#0b0a09}
+#camoff b{font:800 22px/1.05 var(--cond);text-transform:uppercase;letter-spacing:.01em}#camoff p{margin:0;color:var(--dim);font-size:13.5px;max-width:300px}
+#camoff div{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:4px}
+#banner{position:absolute;left:10px;right:10px;bottom:10px;padding:9px 12px;border-radius:10px;background:rgba(64,32,31,.94);color:#ffd9d6;font-size:13px;line-height:1.3}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-weight:700}
+.btn.go{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}.btn.red{background:none;border-color:#6b2a28;color:#ff9a94}
+/* slab */
+#stage{position:relative;flex:none;overflow:hidden;background:radial-gradient(120% 90% at 50% 36%,#fbf8ee 0,#eee7d5 55%,#d8cfb9 100%);color:var(--ink)}
+#stage iframe{position:absolute;left:0;top:0;width:800px;height:800px;border:0;background:transparent;transform-origin:0 0;visibility:hidden;pointer-events:none}
+#hint,#plain{position:absolute;left:0;right:0;top:0;bottom:36px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center;padding:0 34px;color:#6f665a}
+#hint svg{width:58px;height:auto;margin-bottom:4px;opacity:.75}
+#hint b,#plain b{font:800 27px/1.05 var(--cond);color:var(--ink);letter-spacing:.01em;text-transform:uppercase}
+#hint span,#plain span{font-size:13.5px;max-width:280px}
+#noprice{position:absolute;font:700 16px/1.25 var(--cond);color:#6f665a;text-transform:uppercase;letter-spacing:.03em}
+#x{position:absolute;right:calc(var(--sr) + 8px);top:8px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(20,17,15,.78);display:grid;place-items:center;padding:0}
+#x svg{width:16px;height:16px;stroke:var(--paper);fill:none;stroke-width:2.4;stroke-linecap:round}
+#chips{position:absolute;left:0;right:0;bottom:0;height:36px;display:flex;align-items:center;gap:6px;padding:0 calc(var(--sr) + 12px) 0 calc(var(--sl) + 12px);overflow-x:auto;white-space:nowrap;font-size:12.5px;color:#6f665a;scrollbar-width:none}
+#chips::-webkit-scrollbar,#recent::-webkit-scrollbar{display:none}
+#chips button{flex:none;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--panel);padding:0 11px;font-weight:600;color:var(--paper);font-size:12.5px}
+#chips .cap{margin:0 auto}
+#toast{position:absolute;left:50%;top:10px;transform:translateX(-50%);max-width:86%;padding:8px 13px;border-radius:999px;background:rgba(20,17,15,.88);color:var(--paper);font-size:13px;font-weight:600;text-align:center;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+/* recent cards */
+#tray{flex:none;display:flex;align-items:stretch;background:#0e0c0a;border-top:1px solid var(--line);padding-bottom:var(--sb);height:calc(72px + var(--sb))}
+#total{flex:none;display:flex;flex-direction:column;justify-content:center;gap:1px;padding:0 12px 0 calc(var(--sl) + 14px);border-right:1px solid var(--line);min-width:98px;border-top:0;border-bottom:0;border-left:0;background:none;text-align:left}
+#total small{font-size:10px;letter-spacing:.09em;color:var(--dim);font-weight:700;text-transform:uppercase}
+#total b{font:800 25px/1 var(--cond);color:var(--yellow)}#total span{font-size:11.5px;color:var(--dim)}
+#recent{flex:1;min-width:0;display:flex;align-items:center;gap:9px;overflow-x:auto;padding:0 calc(var(--sr) + 12px) 0 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#recent button{flex:none;border:0;background:none;padding:0;display:flex;flex-direction:column;align-items:center;gap:2px;width:46px}
+#recent img{width:34px;height:47px;border-radius:3px;object-fit:cover;background:#2a2521;display:block}
+#recent span{font-size:10.5px;font-weight:700;line-height:1.1}#recent .now img{outline:2px solid var(--yellow);outline-offset:1px}
+#recent .empty{color:var(--dim);font-size:13px}
+/* sheets */
+#veil{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .18s}
+#sheet{position:fixed;left:0;right:0;bottom:0;max-height:calc(100% - var(--st) - 30px);background:var(--panel);border-radius:18px 18px 0 0;transform:translateY(105%);transition:transform .22s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:0 var(--sr) var(--sb) var(--sl);box-shadow:0 -10px 40px rgba(0,0,0,.5)}
+body.sheet #veil{opacity:1;pointer-events:auto}body.sheet #sheet{transform:none}
+#sheet header{display:flex;align-items:center;gap:10px;padding:16px 16px 10px}#sheet header b{flex:1;min-width:0;font:800 23px/1.05 var(--cond);text-transform:uppercase;letter-spacing:.01em}
+#sheet header button{width:36px;height:36px;border-radius:50%;border:0;background:var(--line);display:grid;place-items:center;padding:0;flex:none}
+#sheet header svg{width:15px;height:15px;stroke:var(--paper);fill:none;stroke-width:2.4;stroke-linecap:round}
+#body{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 16px 20px;overscroll-behavior:contain}
+#body h3{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--dim);margin:18px 0 7px;font-weight:700}
+#body p{margin:6px 0;color:var(--dim);font-size:13.5px}#body p b{color:var(--paper)}
+input[type=search]{width:100%;background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px 12px;min-height:46px;font-size:16px;-webkit-appearance:none;appearance:none}
+.row{display:flex;align-items:center;gap:11px;padding:7px 8px;border-radius:10px;background:var(--ink);margin-top:6px;width:100%;border:0;text-align:left;min-height:58px}
+.row img{width:34px;height:47px;border-radius:3px;object-fit:cover;flex:none;background:#000}
+.row .t{flex:1;min-width:0}.row .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:650}.row .t span{font-size:12.5px;color:var(--dim)}
+.row .v{flex:none;font:800 21px/1 var(--cond);color:var(--yellow)}.row .tag{flex:none;font-size:11px;font-weight:700;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.empty{color:var(--dim);font-size:13.5px;padding:8px 2px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}.seg button{flex:1;border:0;background:var(--ink);min-height:44px;font-weight:600}.seg button.on{background:var(--yellow);color:var(--ink);font-weight:800}
+.chipset{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chip{background:var(--yellow);color:var(--ink);font-weight:700;border-radius:999px;padding:5px 6px 5px 12px;font-size:13px;display:flex;align-items:center;gap:5px}
+.chip button{min-height:24px;min-width:24px;padding:0 6px;border:0;background:rgba(0,0,0,.16);border-radius:999px;color:var(--ink);font-weight:800}
+.check{display:flex;gap:10px;align-items:center;margin-top:10px;font-size:14px}.check input{width:22px;height:22px;accent-color:var(--yellow);flex:none}
+.price{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.price em{font-style:normal;font:800 17px/1 var(--cond);width:76px;flex:none}
+.price b{font:800 30px/1 var(--cond);color:var(--yellow);flex:none;min-width:86px}.price span{font-size:12.5px;color:var(--dim);min-width:0}
+.steps{margin:6px 0 0;padding-left:20px;color:var(--dim);font-size:13.5px}.steps li{margin:5px 0}.steps b{color:var(--paper)}
+.stack{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+/* phone held sideways: camera left, slab right */
+#app.land{flex-direction:row}#app.land #cam{flex:1 1 50%}#app.land #side{flex:0 0 50%;min-width:0}#app.land #stage{flex:1 1 0;min-height:0}
+@media (prefers-reduced-motion:reduce){#sheet,#veil,#toast{transition:none}}
+</style></head><body>
+<div id="app">
+ <div id="cam">
+  <video id="v" playsinline webkit-playsinline muted autoplay></video><canvas id="marks"></canvas>
+  <div id="camoff" hidden><b></b><p></p><div></div></div>
+  <div id="top"><div id="pill" class="wait" role="status"><i></i><span>Connecting</span></div><span class="sp"></span>
+   <button class="ib" id="bSearch" aria-label="Find a card by name"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
+   <button class="ib" id="bPhoto" aria-label="Check a card from a photo"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg></button>
+   <button class="ib" id="bSet" aria-label="Sets and settings"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span class="dot" hidden></span></button></div>
+  <button class="ib" id="bTorch" aria-label="Phone light" hidden><svg viewBox="0 0 24 24"><path d="M8 3h8l-1.5 6h-5zM9.5 9h5v9.5a2.5 2.5 0 01-5 0zM12 12.5v2"/></svg></button>
+  <div id="banner" hidden></div>
+ </div>
+ <div id="side">
+  <div id="stage">
+   <div id="hint"><svg viewBox="0 0 58 100" fill="none" stroke="#8d8373" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round"><rect x="2" y="2" width="54" height="96" rx="6"/><rect x="8" y="24" width="42" height="60" rx="3"/><path d="M8 13h28"/></svg><b>Show it a card</b><span>Hold a Pokémon card in the camera above. It names the card and puts it in a slab with its prices.</span></div>
+   <div id="plain" hidden><b></b><span></span></div>
+   <iframe src="graphic.html" title="Card slab" tabindex="-1"></iframe><iframe src="graphic.html" title="Card slab" tabindex="-1"></iframe>
+   <div id="noprice" hidden>No sold price<br>on record</div>
+   <button id="x" aria-label="Put the slab away" hidden><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+   <div id="toast" role="status"></div><div id="chips"></div>
+  </div>
+  <div id="tray"><button id="total" aria-label="Recent cards and their total"><small>Raw total</small><b>$0</b><span>0 cards</span></button><div id="recent"></div></div>
+ </div>
+</div>
+<div id="veil"></div><div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><header><b id="sheetTitle"></b><button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header><div id="body"></div></div>
+<input type="file" id="file" accept="image/*" hidden>
+<script>
+// Steve Cards on a phone. The camera picture goes to the card helper on the Mac, which names the card; the slab is the same
+// graphic the stream and the edited videos use (graphic.html), drawn here.
+const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>v==null?'':v>=100000?'$'+Math.round(v/1000)+'K':v>=100?'$'+Math.round(v).toLocaleString('en-US'):'$'+v.toFixed(2);
+const sleep=ms=>new Promise(r=>setTimeout(r,ms)),enc=encodeURIComponent,dpr=Math.min(3,window.devicePixelRatio||1),CHIPS=36;
+const store=(k,v)=>{try{if(v===undefined){const x=localStorage.getItem('sc_'+k);return x==null?null:JSON.parse(x)}localStorage.setItem('sc_'+k,JSON.stringify(v))}catch(e){}return null};
+const arr=x=>Array.isArray(x)?x:[];
+const S={printing:store('printing')==='unlimited'?'unlimited':'1st',focus:arr(store('focus')),only:store('only')!==false,recent:arr(store('recent')),prefer:store('prefer')||{}};
+const sid=Array.from(crypto.getRandomValues(new Uint8Array(10)),b=>b.toString(16).padStart(2,'0')).join('');
+const app=$('#app'),cam=$('#cam'),video=$('#v'),marks=$('#marks'),stage=$('#stage'),reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T={};window.SC=T;  // a few things the test tools read
+let sets=[],hello=null,current=null,linkOK=null,gone=false,sheetOpen=false;
+
+async function api(path,opt,ms){const c=new AbortController(),t=setTimeout(()=>c.abort(),ms||7000);
+  try{const r=await fetch(path,Object.assign({signal:c.signal,cache:'no-store'},opt||{}));if(!r.ok){const e=Error('HTTP '+r.status);e.status=r.status;throw e}return await r.json()}finally{clearTimeout(t)}}
+const look=(blob,one,ms)=>api(`api/look?s=${sid}&p=${S.printing}&o=${S.only?1:0}&f=${enc(S.focus.join(','))}${one?'&one=1':''}`,{method:'POST',body:blob,headers:{'Content-Type':'image/jpeg'}},ms);
+function pill(kind,text){const p=$('#pill');p.className=kind;p.lastElementChild.textContent=text}
+let toastT;function toast(text,stay){const t=$('#toast');t.textContent=text;t.classList.add('on');clearTimeout(toastT);if(!stay)toastT=setTimeout(()=>t.classList.remove('on'),2600)}
+function link(ok,err){
+  if(err&&err.status===404){gone=true;stopCam();pill('bad','Link replaced');camMsg('gone');return}
+  if(ok===linkOK)return;linkOK=ok;const b=$('#banner');
+  if(ok){b.hidden=true;status()}else{pill('bad',"Can't reach the Mac");b.textContent='No answer from the card helper. Is it running on the Mac, and is this phone on the same Wi-Fi?';b.hidden=false;draw(null)}}
+function status(){if(gone||linkOK===false)return;if(stream)pill('live','Live');else pill(linkOK?'':'wait',linkOK?'Camera off':'Connecting')}
+
+// ---- layout: camera on top, slab under it, recent cards at the bottom ----
+let camBox={w:1,h:1},stageBox={w:1,h:1};
+function layout(){const W=innerWidth,H=innerHeight,land=W>H*1.15;app.classList.toggle('land',land);
+  if(land)stage.style.height='';
+  else{const room=H-$('#tray').offsetHeight,k=Math.min(W/700,(room-Math.max(190,H*.34)-CHIPS)/720);stage.style.height=Math.max(150,Math.round(720*k+CHIPS))+'px'}
+  camBox={w:cam.clientWidth,h:cam.clientHeight};stageBox={w:stage.clientWidth,h:stage.clientHeight};marks.width=Math.round(camBox.w*dpr);marks.height=Math.round(camBox.h*dpr);
+  for(const s of slots)if(s.on&&!s.on.loading)place(s);draw(lastFound.list,lastFound.w)}
+addEventListener('resize',()=>layout());addEventListener('orientationchange',()=>setTimeout(layout,250));
+
+// ---- camera ----
+let stream=null,track=null,starting=false,torch=false;
+const CAMTEXT={denied:['The camera is off for this page',"Allow the camera for this site in your browser's settings, then try again. You can also check a card from a photo.",'pr'],
+  none:['No camera here','You can still check a card from a photo.','p'],
+  insecure:['Opened without the secure link',"Open the link from the Mac's phone page again. It starts with https.",'p'],
+  error:['The camera did not start','Another app may be using it.','rp'],tap:['Camera ready','','s'],
+  gone:['This phone link has been replaced',"On the Mac, open the card helper's phone page and scan the new code.",'']};
+const HINT=$('#hint span').textContent;
+function camMsg(kind){const o=$('#camoff');T.cam=kind||'on';$('#hint span').textContent=!kind||kind==='tap'?HINT:'Check a card from a photo with the picture button, or find it by name with the search button.';if(!kind){o.hidden=true;return}const[t,p,btn]=CAMTEXT[kind];o.children[0].textContent=t;o.children[1].textContent=p;
+  o.children[2].innerHTML=(btn.includes('s')?'<button class="btn go" data-a="start">Start the camera</button>':'')+(btn.includes('p')?'<button class="btn go" data-a="photo">Use a photo</button>':'')+(btn.includes('r')?'<button class="btn" data-a="retry">Try again</button>':'');o.hidden=false}
+$('#camoff').onclick=e=>{const a=e.target.dataset.a;if(a==='photo')$('#file').click();if(a==='retry')startCam();if(a==='start')video.play().then(()=>camMsg(null),()=>{})};
+async function startCam(){if(stream||starting||gone)return;starting=true;
+  try{if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw Object.assign(Error('no camera access'),{name:'Insecure'});
+    const s=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:1280},height:{ideal:720}}});
+    if(document.hidden||gone){s.getTracks().forEach(t=>t.stop());starting=false;return}
+    stream=s;track=s.getVideoTracks()[0];track.addEventListener('ended',()=>{stopCam();if(!document.hidden)setTimeout(startCam,600)});
+    video.srcObject=s;try{await video.play()}catch(e){}
+    let cap={};try{cap=track.getCapabilities?track.getCapabilities():{}}catch(e){}$('#bTorch').hidden=!cap.torch;
+    camMsg(video.paused?'tap':null);awake()}
+  catch(e){stream=track=null;camMsg(e.name==='NotAllowedError'||e.name==='SecurityError'?'denied':e.name==='NotFoundError'||e.name==='OverconstrainedError'?'none':e.name==='Insecure'?'insecure':'error')}
+  starting=false;status()}
+function stopCam(){if(stream)stream.getTracks().forEach(t=>t.stop());stream=track=null;torch=false;$('#bTorch').classList.remove('on');try{video.srcObject=null}catch(e){}status()}
+$('#bTorch').onclick=async()=>{if(!track)return;torch=!torch;try{await track.applyConstraints({advanced:[{torch}]})}catch(e){torch=false}$('#bTorch').classList.toggle('on',torch)};
+let lock=null;async function awake(){try{if('wakeLock' in navigator&&!lock){lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>lock=null)}}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCam();else{linkOK=null;startCam()}});  // the camera rests while the app is in the background
+
+// ---- looking: a few pictures a second go to the Mac ----
+const cv=document.createElement('canvas'),cx=cv.getContext('2d',{alpha:false});
+function grab(){if(camBox.w<2||camBox.h<2)return null;const vw=video.videoWidth,vh=video.videoHeight,s=Math.max(camBox.w/vw,camBox.h/vh),sw=camBox.w/s,sh=camBox.h/s,k=Math.min(1,960/Math.max(sw,sh));  // exactly the part of the camera picture you see
+  const w=Math.round(sw*k),h=Math.round(sh*k);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+  cx.drawImage(video,(vw-sw)/2,(vh-sh)/2,sw,sh,0,0,w,h);return new Promise(ok=>cv.toBlob(ok,'image/jpeg',.82))}
+let lastSent=0,lastSeen=0,lastHit=0,fails=0,autoName=null,lastFound={list:null,w:1};T.looks=0;T.hits=[];
+async function loop(){for(;;){await sleep(40);
+  if(gone)return;
+  if(document.hidden||sheetOpen||!stream||video.readyState<2||!video.videoWidth||video.paused){if(!stream&&linkOK!==true&&!document.hidden){await ping();await sleep(1500)}await sleep(200);continue}
+  const now=performance.now(),gap=now-lastSeen<3000?230:now-lastSeen<60000?450:900;  // quicker while a card is about, slower when nothing is
+  if(now-lastSent<gap)continue;lastSent=now;
+  try{const b=await grab();if(!b)continue;const r=await look(b,0,5000);fails=0;T.looks++;T.ms=r.ms;link(true);onLook(r)}
+  catch(e){if(e.status===404)link(false,e);else if(!e.status||e.status>=500){fails++;if(fails>=2)link(false,e)}await sleep(Math.min(3000,400*Math.max(1,fails)))}}}
+async function ping(){try{hello=await api('api/hello',null,4000);link(true)}catch(e){link(false,e)}}
+function onLook(r){lastFound={list:r.found,w:r.w};draw(r.found,r.w);const now=performance.now();if(r.found.length)lastSeen=now;
+  const h=r.hit;if(!h){if(now-lastHit>2500)autoName=null;return}
+  lastHit=now;if(h.name===autoName)return;  // the same card is still in view: its slab is already up
+  autoName=h.name;T.hits.push({id:h.id,name:h.name,at:Date.now()});const fam=[h].concat(h.alts||[]),want=S.prefer[h.name],pick=fam.find(a=>a.id===want)||h;
+  show(pick.id,{family:fam,brief:pick})}
+function draw(found,w){const c=marks.getContext('2d'),W=marks.width,H=marks.height;c.clearRect(0,0,W,H);c.lineJoin='round';c.lineCap='round';
+  if(!found||!found.length){if(!stream)return;const h=Math.min(H*.8,W*.74*88/63),bw=h*63/88,x=(W-bw)/2,y=(H-h)/2+H*.03,a=bw*.16;  // corner marks: about where a card should sit
+    c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2.5*dpr;c.shadowBlur=0;c.beginPath();
+    for(const[px,py,dx,dy]of[[x,y,1,1],[x+bw,y,-1,1],[x+bw,y+h,-1,-1],[x,y+h,1,-1]]){c.moveTo(px+dx*a,py);c.lineTo(px,py);c.lineTo(px,py+dy*a)}c.stroke();return}
+  const k=W/w;for(const f of found){c.beginPath();f.q.forEach((p,i)=>i?c.lineTo(p[0]*k,p[1]*k):c.moveTo(p[0]*k,p[1]*k));c.closePath();
+    c.shadowColor='rgba(0,0,0,.7)';c.shadowBlur=5*dpr;c.lineWidth=(f.ok?4:2)*dpr;c.strokeStyle=f.ok?'#ffd21f':'rgba(255,255,255,.8)';c.stroke()}}
+
+// ---- the slab: two copies of graphic.html, so one can leave while the next arrives ----
+const slots=[...document.querySelectorAll('#stage iframe')].map(f=>({f,on:null,warming:false}));
+const framesReady=Promise.all(slots.map(s=>new Promise(r=>{const ok=()=>{try{return s.f.contentWindow&&s.f.contentWindow.setCard}catch(e){return false}};ok()?r():s.f.addEventListener('load',r)})));
+const rowsOf=c=>(c.raw?1:0)+(c.graded?(c.graded.psa9||c.graded.grade9?1:0)+(c.graded.psa10?1:0):0);
+function place(s){const k=Math.min(stageBox.w/700,(stageBox.h-CHIPS)/720),x=stageBox.w/2-387*k,y=(stageBox.h-CHIPS)/2-398*k;s.f.style.transform=`translate(${x}px,${y}px) scale(${k})`;
+  if(s.on&&!s.warming){const n=$('#noprice');n.hidden=s.on.rows>0;n.style.left=x+452*k+'px';n.style.top=y+560*k+'px';n.style.fontSize=Math.max(12,30*k)+'px'}}
+async function slab(c,alive){await framesReady;if(alive&&!alive())return false;const now=performance.now();
+  for(const o of slots)if(o.on&&!o.on.loading)o.on.D=Math.min(o.on.D,(now-o.on.t0)/1000+.34);  // whatever is up starts to leave
+  const s=slots.find(s=>!s.on)||slots.reduce((a,b)=>a.on.t0<b.on.t0?a:b),on=s.on={id:c.card_id,t0:0,D:1e9,loading:true,rows:rowsOf(c)},w=s.f.contentWindow;s.warming=false;s.f.style.opacity='';
+  try{await w.setCard(Object.assign({},c,{side:'left'}))}
+  catch(e){try{await w.setCard(Object.assign({},c,{side:'left',art_uri:'thumb/'+enc(c.card_id)}))}catch(e2){if(s.on===on)s.on=null;return false}}  // the big picture did not load: the small one always does
+  if(s.on!==on)return false;
+  if(alive&&!alive()){s.on=null;return false}
+  $('#hint').hidden=true;$('#plain').hidden=true;place(s);on.t0=performance.now();on.loading=false;w.seek(reduced?1.6:0,on.D);s.f.style.visibility='visible';$('#x').hidden=false;return true}
+function away(){const now=performance.now();for(const o of slots)if(o.on&&!o.on.loading)o.on.D=Math.min(o.on.D,(now-o.on.t0)/1000+.34);else if(o.on)o.on=null;
+  current=null;$('#x').hidden=true;$('#noprice').hidden=true;$('#plain').hidden=true;chips();tray();setTimeout(()=>{if(!current&&!slots.some(s=>s.on))$('#hint').hidden=false},380)}
+let fr=0;function tick(now){fr++;for(const s of slots){const o=s.on;if(!o||o.loading)continue;const t=(now-o.t0)/1000;
+    if(t>=o.D){s.f.style.visibility='hidden';s.on=null;if(!slots.some(x=>x.on)&&!current)$('#hint').hidden=false}
+    else if(t<1.7||o.D<1e8||fr&1){try{s.f.contentWindow.seek(reduced&&o.D>1e8?Math.max(t,1.6):t,o.D)}catch(e){}}}  // settled: every other frame is plenty for the slow drift
+  requestAnimationFrame(tick)}
+async function warm(){if(!hello||!hello.warm)return;await framesReady;let c;try{c=(await api('api/card/'+enc(hello.warm)+'?p=1st',null,9000)).card}catch(e){return}
+  const s=slots[1];if(!c||s.on)return;s.warming=true;  // a phone's first slab is slow to draw, so draw one now, too faint to see
+  try{await s.f.contentWindow.setCard(Object.assign({},c,{side:'left'}))}catch(e){s.warming=false;return}
+  if(!s.warming||s.on)return;place(s);s.f.style.opacity='0.01';s.f.style.visibility='visible';const t0=performance.now();
+  await new Promise(r=>{const step=n=>{const t=(n-t0)/1000;if(t>1.2||!s.warming||s.on)return r();try{s.f.contentWindow.seek(t,1.2)}catch(e){}requestAnimationFrame(step)};requestAnimationFrame(step)});
+  if(s.warming&&!s.on){s.f.style.visibility='hidden';s.f.style.opacity=''}s.warming=false}
+
+// ---- showing a card ----
+const facts=new Map();let seq=0;T.shown=[];
+async function getCard(id){const k=id+'|'+S.printing;if(facts.has(k))return facts.get(k);const r=await api('api/card/'+enc(id)+'?p='+S.printing,null,10000);if(r.card)facts.set(k,r.card);return r.card||{missing:true,brief:r.brief}}
+async function show(id,o){o=o||{};const my=++seq;let c;
+  try{c=await getCard(id)}catch(e){if(my===seq)toast("Couldn't get that card from the Mac.");return}
+  if(my!==seq)return;  // a newer card took over while this one was loading
+  if(c.missing){const b=c.brief||o.brief||{};away();current={id,card:null,family:o.family||[]};$('#hint').hidden=true;const p=$('#plain');p.children[0].textContent=b.name||'Card found';p.children[1].textContent=[b.set,b.number,b.year].filter(Boolean).join(' · ')+'. No price data for it right now.';p.hidden=false;chips();return}
+  current={id,card:c,family:o.family||(current&&current.card&&current.card.name===c.name?current.family:[])};T.shown.push({id,name:c.name,usd:c.raw&&c.raw.usd,at:Date.now(),by:o.manual?'hand':'camera'});
+  if(await slab(c,()=>my===seq)===false&&my===seq){toast("That card's picture did not load.");return}
+  if(my!==seq)return;remember(c);chips();tray();if(navigator.vibrate&&!o.manual&&navigator.userActivation&&navigator.userActivation.hasBeenActive)try{navigator.vibrate(12)}catch(e){}}
+function chips(){const el=$('#chips'),others=current?current.family.filter(a=>a.id!==current.id):[];
+  el.innerHTML=!current?'':others.length?'<span>Same picture in</span>'+others.map(a=>`<button data-id="${esc(a.id)}">${esc(a.set)} ${esc(a.number)}</button>`).join(''):current.card?'<span class="cap">Tap the slab for details</span>':''}
+$('#chips').onclick=e=>{const id=e.target.dataset.id;if(!id||!current)return;const a=current.family.find(x=>x.id===id);if(a){S.prefer[a.name]=id;const k=Object.keys(S.prefer);if(k.length>200)delete S.prefer[k[0]];store('prefer',S.prefer)}  // this printing is remembered for the next time the picture shows
+  show(id,{family:current.family,manual:true,brief:a})};
+$('#x').onclick=e=>{e.stopPropagation();away()};
+stage.onclick=e=>{if(e.target.closest('button'))return;if(current&&current.card)details()};
+
+// ---- recent cards ----
+function remember(c){S.recent=[{id:c.card_id,name:c.name,set:c.set,number:c.number,usd:c.raw?c.raw.usd:null,printing:c.printing,at:Date.now()}].concat(S.recent.filter(r=>r.id!==c.card_id)).slice(0,60);store('recent',S.recent)}
+function tray(){const r=S.recent,sum=r.reduce((a,x)=>a+(x.usd||0),0);$('#total b').textContent=sum>=100?'$'+Math.round(sum).toLocaleString('en-US'):'$'+sum.toFixed(2);$('#total span').textContent=r.length+(r.length===1?' card':' cards');
+  $('#recent').innerHTML=r.length?r.map(x=>`<button data-id="${esc(x.id)}" class="${current&&current.id===x.id?'now':''}" aria-label="${esc(x.name)}, ${esc(x.set)}"><img src="thumb/${enc(x.id)}" alt="" loading="lazy"><span>${x.usd==null?'–':money(x.usd)}</span></button>`).join(''):'<span class="empty">Cards you check line up here.</span>'}
+$('#recent').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.id,{manual:true})};
+$('#total').onclick=()=>recentSheet();
+
+// ---- sheets ----
+function sheet(title,html){lastFound={list:null,w:1};draw(null);$('#sheetTitle').textContent=title;$('#body').innerHTML=html;$('#body').scrollTop=0;document.body.classList.add('sheet');sheetOpen=true}
+function shut(){document.body.classList.remove('sheet');sheetOpen=false;if(document.activeElement)document.activeElement.blur()}
+$('#close').onclick=shut;$('#veil').onclick=shut;
+if(window.visualViewport)visualViewport.addEventListener('resize',()=>{const v=visualViewport,kb=Math.max(0,innerHeight-v.height-v.offsetTop),sh=$('#sheet');sh.style.bottom=kb>80?kb+'px':'';sh.style.maxHeight=kb>80?(v.height-12)+'px':''});
+const row=(c,right)=>`<button class="row" data-id="${esc(c.id)}"><img src="thumb/${enc(c.id)}" alt="" loading="lazy"><span class="t"><b>${esc(c.name)}</b><span>${esc(c.set)} · ${esc(c.number)}${c.year?' · '+esc(c.year):''}</span></span>${right||''}</button>`;
+$('#body').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b&&!b.dataset.keep){const fam=b.dataset.fam?JSON.parse(b.dataset.fam):null;shut();show(b.dataset.id,{manual:true,family:fam||undefined})}});
+$('#bSearch').onclick=()=>{sheet('Find a card','<input id="q" type="search" placeholder="Card name, for example charizard" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Card name"><div id="res"><div class="empty">Type two letters or more. Add a set or a number to narrow it, like “pikachu jungle”.</div></div>');
+  const q=$('#q');let t;q.oninput=()=>{clearTimeout(t);t=setTimeout(async()=>{const v=q.value.trim();if(v.length<2){$('#res').innerHTML='';return}
+    let r;try{r=await api('api/search?q='+enc(v)+'&f='+enc(S.focus.join(',')))}catch(e){$('#res').innerHTML='<div class="empty">No answer from the Mac.</div>';return}
+    if(q.value.trim()!==v)return;$('#res').innerHTML=r.length?r.map(c=>row(c)).join(''):'<div class="empty">No card with that name.</div>'},170)};
+  setTimeout(()=>q.focus(),260)};
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function details(){const c=current.card,g=c.graded||{},by={market:'market price'},when=d=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(d||'');return m?`, ${+m[3]} ${MON[m[2]-1]} ${m[1]}`:''};
+  const rows=[];if(c.raw)rows.push(['RAW',c.raw.usd,`${c.raw.source||'TCGplayer'} ${by[c.raw.kind]||'price'}${when(c.raw.as_of)}`]);
+  const nine=g.psa9?['PSA 9','psa9']:g.grade9?['GRADE 9','grade9']:null;if(nine)rows.push([nine[0],g[nine[1]].usd,`${g[nine[1]].source||''}${nine[1]==='grade9'?' (graders mixed)':''}${when(g[nine[1]].as_of)}`]);
+  if(g.psa10)rows.push(['PSA 10',g.psa10.usd,`${g.psa10.source||''}${when(g.psa10.as_of)}`]);
+  const two=c.printing==='1st'||c.printing==='unlimited',others=current.family.filter(a=>a.id!==current.id);
+  sheet(c.name,`<p><b>${esc(c.year)} ${esc(c.set)}</b> · ${esc(c.number)}${c.set_total?'/'+esc(c.set_total):''} · ${esc(c.rarity||'')}</p>
+   ${rows.length?rows.map(r=>`<div class="price"><em>${r[0]}</em><b>${money(r[1])}</b><span>${esc(r[2])}</span></div>`).join(''):'<p>No sold price on record for this card.</p>'}
+   ${rows.length&&!nine&&!g.psa10?'<p>Graded prices are only on file for some sets so far.</p>':''}
+   <div class="price"><em>STEVE</em><b>${(+c.score).toFixed(1).replace('10.0','10')}</b><span>Steve score out of 10${c.score_by==='steve'?', set by Steve':', worked out from price, rarity, fame and age'}</span></div>
+   ${two?`<h3>Edition to price</h3><div class="seg" id="ed"><button data-v="1st" class="${S.printing==='1st'?'on':''}">1st Edition</button><button data-v="unlimited" class="${S.printing==='unlimited'?'on':''}">Unlimited</button></div><p>The camera cannot see the small 1st Edition stamp, so you choose.</p>`:''}
+   ${others.length?'<h3>Same picture in other sets</h3>'+others.map(a=>row(a)).join(''):''}
+   <div class="stack"><button class="btn" id="wrong">Not this card? Find it by name</button><button class="btn red" id="drop">Take it off the recent list</button></div>`);
+  if(two)$('#ed').onclick=e=>{const v=e.target.dataset.v;if(v&&v!==S.printing){setPrinting(v);shut()}};
+  $('#body').querySelectorAll('.row').forEach(b=>b.dataset.fam=JSON.stringify(current.family));
+  $('#wrong').onclick=()=>$('#bSearch').onclick();$('#drop').onclick=()=>{S.recent=S.recent.filter(r=>r.id!==current.id);store('recent',S.recent);shut();away()}}
+function setPrinting(v){S.printing=v;store('printing',v);if(current&&current.card)show(current.id,{manual:true,family:current.family})}
+function recentSheet(){const r=S.recent,sum=r.reduce((a,x)=>a+(x.usd||0),0);
+  sheet('Recent cards',r.length?`<p><b>${r.length} ${r.length===1?'card':'cards'}</b>, raw total <b>${money(sum)}</b>. Prices are as of when each card was checked.</p>${r.map(x=>row(x,`<span class="v">${x.usd==null?'–':money(x.usd)}</span>`)).join('')}<div class="stack"><button class="btn red" id="clear">Clear the list</button></div>`:'<div class="empty">Cards you check line up here, with a running raw total.</div>');
+  const c=$('#clear');if(c)c.onclick=()=>{S.recent=[];store('recent',S.recent);tray();shut()}}
+function settings(){const standalone=navigator.standalone||matchMedia('(display-mode:standalone)').matches,ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  sheet('Sets and settings',`<h3>Sets you are opening</h3><input id="sq" type="search" placeholder="Add a set, for example gym heroes" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Add a set"><div id="sres"></div><div class="chipset" id="foc"></div>
+   <label class="check"><input type="checkbox" id="only"${S.only?' checked':''}> Only name cards from these sets</label>
+   <p>Optional, and the surest way to get names right. With no set chosen it names any English card, and an old card that was reprinted can come up under a sister set.</p>
+   <h3>Edition to price (old sets)</h3><div class="seg" id="ed2"><button data-v="1st" class="${S.printing==='1st'?'on':''}">1st Edition</button><button data-v="unlimited" class="${S.printing==='unlimited'?'on':''}">Unlimited</button></div>
+   ${standalone?'':`<h3>Put it on your Home Screen</h3>${ios?`<p>An iPhone only opens a Home Screen icon for a site it trusts, so do this once, in this order:</p><ol class="steps">
+     <li>Tap <b>Download the Mac’s certificate</b> below, then <b>Allow</b>.</li>
+     <li>Open <b>Settings</b>, tap <b>Profile Downloaded</b> near the top, then <b>Install</b>.</li>
+     <li>In <b>Settings › General › About › Certificate Trust Settings</b>, switch on <b>Steve Cards phone link</b>.</li>
+     <li>Come back to this page in Safari and reload it. Then open <b>Share</b> (on newer iPhones: the menu button at the bottom, then Share, then View More) and tap <b>Add to Home Screen</b>.</li></ol>`:`<ol class="steps"><li>In the browser menu tap <b>Add to Home screen</b> or <b>Install app</b>.</li>
+     <li>To stop the “not private” warning, tap the button below and install the file under <b>Settings › Security › Encryption &amp; credentials › Install a certificate › CA certificate</b>.</li></ol>`}
+     <p>That certificate only works for this Mac on your own network. It cannot be used for any other website.</p><div class="stack"><a class="btn" href="ca.cer" style="display:grid;place-items:center;text-decoration:none;color:inherit">Download the Mac’s certificate</a></div>`}
+   <h3>About</h3><p>Connected to the card helper on <b>${esc(hello?hello.mac:'the Mac')}</b>${hello?`, which knows ${hello.cards.toLocaleString('en-US')} English cards in ${hello.sets} sets`:''}. Pictures from this phone are looked at there and never saved. It works while the helper is running and this phone is on the same Wi-Fi.</p>`);
+  const foc=()=>{$('#foc').innerHTML=S.focus.map(id=>{const x=sets.find(z=>z.id===id);return `<span class="chip">${esc(x?x.name:id)}<button data-drop="${esc(id)}" aria-label="Remove ${esc(x?x.name:id)}">×</button></span>`}).join('');$('#bSet .dot').hidden=!S.focus.length};foc();
+  const save=()=>{store('focus',S.focus);store('only',S.only);foc();autoName=null};
+  $('#sq').oninput=()=>{const q=$('#sq').value.trim().toLowerCase();$('#sres').innerHTML=q.length<2?'':sets.filter(s=>!S.focus.includes(s.id)&&(s.name+' '+s.year).toLowerCase().includes(q)).slice(0,8).map(s=>`<button class="row" data-id="${esc(s.id)}" data-keep="1"><span class="t"><b>${esc(s.name)}</b><span>${esc(s.year)} · ${s.cards} cards</span></span><span class="tag">Add</span></button>`).join('')||'<div class="empty">No set with that name.</div>'};
+  $('#sres').onclick=e=>{const b=e.target.closest('[data-id]');if(b){S.focus=S.focus.concat(b.dataset.id).slice(0,20);$('#sq').value='';$('#sres').innerHTML='';save()}};
+  $('#foc').onclick=e=>{const id=e.target.dataset.drop;if(id){S.focus=S.focus.filter(x=>x!==id);save()}};$('#only').onchange=()=>{S.only=$('#only').checked;save()};
+  $('#ed2').onclick=e=>{const v=e.target.dataset.v;if(v){setPrinting(v);for(const b of $('#ed2').children)b.className=b.dataset.v===v?'on':''}}}
+$('#bSet').onclick=settings;
+
+// ---- a photo instead of the live camera ----
+$('#bPhoto').onclick=()=>$('#file').click();
+function shrink(file,longest){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const k=Math.min(1,longest/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*k);c.height=Math.round(im.naturalHeight*k);
+  c.getContext('2d',{alpha:false}).drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>b?ok(b):no(Error('no picture')),'image/jpeg',.86)};im.onerror=()=>{URL.revokeObjectURL(u);no(Error('not a picture'))};im.src=u})}
+$('#file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;toast('Looking at the photo…',1);let r;
+  try{r=await look(await shrink(f,1600),1,25000)}catch(x){toast(x.status===404?'This phone link has been replaced.':x.status?'The Mac could not read that photo.':"That photo did not reach the Mac.");return}
+  T.photo=r.found;const n=r.found.length;if(!n){toast('No card found in that photo. Try closer and flatter, with less glare.');return}
+  $('#toast').classList.remove('on');const fam=x=>[x].concat(x.alts||[]),pick=x=>fam(x).find(a=>a.id===S.prefer[x.name])||x;
+  if(n===1){show(pick(r.found[0]).id,{manual:true,family:fam(r.found[0])});return}
+  sheet(n+' cards in the photo','<p>Tap one to see its slab.</p>'+r.found.map(x=>row(pick(x),x.ok?'':'<span class="tag">not sure</span>')).join(''));
+  $('#body').querySelectorAll('.row').forEach((b,i)=>b.dataset.fam=JSON.stringify(fam(r.found[i])))};
+
+// ---- start ----
+(async()=>{layout();tray();requestAnimationFrame(tick);
+  try{hello=await api('api/hello',null,5000);link(true)}catch(e){link(false,e)}
+  if(gone)return;
+  $('#bSet .dot').hidden=!S.focus.length;api('api/sets',null,8000).then(x=>sets=x,()=>{});
+  startCam();loop();warm();
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(()=>T.sw=true,()=>T.sw=false)})();
+</script></body></html>

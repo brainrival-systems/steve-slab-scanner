@@ -1,0 +1,13 @@
+{
+  "score": {
+    "weights": {"value": 0.45, "rarity": 0.25, "icon": 0.20, "vintage": 0.10},
+    "value_floor_usd": 0.25,
+    "value_ceiling_usd": 5000
+  },
+  "iconic": {
+    "10": ["Charizard", "Pikachu", "Mewtwo", "Mew", "Lugia", "Umbreon", "Rayquaza", "Gengar"],
+    "8": ["Blastoise", "Venusaur", "Gyarados", "Dragonite", "Eevee", "Espeon", "Ho-Oh", "Snorlax", "Raichu", "Sylveon", "Greninja", "Tyranitar", "Celebi"],
+    "6": ["Alakazam", "Machamp", "Arcanine", "Zapdos", "Moltres", "Articuno", "Scizor", "Lucario", "Gardevoir", "Vaporeon", "Jolteon", "Flareon", "Charmeleon", "Charmander", "Squirtle", "Bulbasaur", "Giratina", "Ninetales", "Lapras"]
+  },
+  "currency": "USD"
+}

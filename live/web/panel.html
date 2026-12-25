@@ -1,0 +1,122 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Card overlay controls</title><style>
+:root{--ink:#08080d;--panel:#17171c;--line:#33353d;--paper:#fff;--dim:#a2a4ab;--yellow:#fff;--red:#d7263d;--green:#49c46b}
+*{box-sizing:border-box}html,body{margin:0;background:var(--ink);color:var(--paper);font:15px/1.35 -apple-system,"Helvetica Neue",Arial,sans-serif}
+main{max-width:560px;margin:0 auto;padding:10px 12px 28px}
+h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin:18px 0 6px;font-weight:700}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:8px 12px;min-height:40px}
+button:hover{border-color:var(--dim)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--yellow);outline-offset:1px}
+.big{display:flex;gap:8px}.big button{flex:1;font-weight:800;font-size:17px;min-height:54px}
+#hide{background:var(--red);border-color:var(--red);color:#fff}#auto.on{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+#status{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;color:var(--dim);padding:8px 10px;background:var(--panel);border-radius:8px}
+#status b{color:var(--paper);font-weight:600}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:6px}.dot.ok{background:var(--green)}
+#problem{margin-top:6px;padding:8px 10px;border-radius:8px;background:#40201f;color:#ffd9d6;font-size:13px;display:none}
+input[type=text],input[type=number],select{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-height:40px}
+.row{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:8px;background:var(--panel);margin-top:6px}
+.row img{width:34px;height:47px;border-radius:3px;object-fit:cover;flex:none;background:#000}
+.row .t{flex:1;min-width:0}.row .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.row .t span{font-size:12.5px;color:var(--dim)}
+.row button{flex:none;min-height:34px;padding:5px 11px;font-weight:700}
+.alt{font-size:12.5px;color:var(--dim);margin:3px 0 0 52px}.alt button{min-height:28px;padding:2px 8px;margin:2px 4px 0 0;font-size:12.5px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}.seg button{flex:1;border:0;border-radius:0;background:var(--panel)}.seg button.on{background:var(--yellow);color:var(--ink);font-weight:800}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}label{display:block;font-size:12.5px;color:var(--dim);margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.chip{background:var(--yellow);color:var(--ink);font-weight:700;border-radius:999px;padding:4px 6px 4px 11px;font-size:13px;display:flex;align-items:center;gap:4px}
+.chip button{min-height:22px;padding:0 7px;border:0;background:rgba(0,0,0,.15);border-radius:999px;color:var(--ink);font-weight:800}
+.empty{color:var(--dim);font-size:13px;padding:4px 2px}#note{font-size:13px;color:var(--dim);margin-top:6px;min-height:18px}
+#layers button{min-height:46px;font-weight:700}#layers button+button{border-left:1px solid rgba(0,0,0,.4)}.row button.sq{width:40px;padding:0;font-size:20px}details{margin-top:8px}summary{cursor:pointer;color:var(--dim);font-size:13px;padding:6px 2px}
+details .two{margin-top:8px}#fresh{margin-top:10px}#fresh.sure{background:var(--red);border-color:var(--red);color:#fff}
+</style></head><body><main>
+<div id="status"><span><span class="dot" id="dot"></span><b id="obs">Connecting…</b></span><span>Camera <b id="cam">–</b></span><span><b id="fps">0</b> looks a second</span><span>Overlay <b id="ov">–</b></span></div>
+<div id="problem"></div>
+<h2><label for="device" style="font:inherit;color:inherit;margin:0">Camera</label></h2>
+<select id="device"></select><div class="empty" id="devnote"></div><button id="devadd" style="display:none;width:100%">Add a camera to the scene that is live in OBS</button>
+<h2>Now</h2>
+<div class="big"><button id="hide">Hide slab</button><button id="auto">Auto</button></div>
+<h2>Stream info on screen</h2>
+<div class="seg" id="layers"><button data-l="pack">Pack</button><button data-l="totals">Total</button><button data-l="strip">Last pulls</button><button data-l="board">Top pulls</button></div>
+<div class="row" style="margin-top:8px"><div class="t"><b id="pkline">Pack 1</b><span id="pksub">–</span></div><button class="sq" id="pkprev" aria-label="Back one pack">−</button><button id="pknext">Next pack</button></div>
+<div id="tally"></div>
+<details><summary>Names and numbers on screen</summary>
+<div class="two"><div><label for="iname">Name on the total</label><input type="text" id="iname" data-info="name" maxlength="40" placeholder="for example STEVEWILLDOIT" autocomplete="off"></div>
+<div><label for="iopening">What is being opened</label><input type="text" id="iopening" data-info="opening" maxlength="40" placeholder="blank: the set's name" autocomplete="off"></div></div>
+<div class="two"><div><label for="ipacks">Packs in the box</label><input type="number" id="ipacks" data-info="packs" min="0" step="1" inputmode="numeric" placeholder="for example 36"></div>
+<div><label for="isize">Cards in a pack</label><input type="number" id="isize" data-info="pack_size" min="0" step="1" inputmode="numeric" placeholder="for example 11"></div></div>
+<div class="two"><div><label for="ipause">Next pack by itself after a pause of (seconds)</label><input type="number" id="ipause" data-info="pause" min="0" step="1" inputmode="numeric" placeholder="blank: only the button"></div>
+<div><label>&nbsp;</label><button id="fresh" style="width:100%">Start a new tally</button></div></div>
+<div class="empty">A card is counted when its slab goes on, once per pack. Seen again, its slab comes back but it is not counted again. "Count" under Show a card yourself adds one the camera missed, without a slab. "Again" shows a slab once more without counting it twice.</div>
+</details>
+<h2>Show a card yourself</h2>
+<input type="text" id="q" placeholder="Type a card name, for example gengar" autocomplete="off" aria-label="Search for a card">
+<div id="results"></div>
+<h2>In view right now</h2><div id="seen"><div class="empty">No card recognized at the moment.</div></div>
+<h2>Recent slabs</h2><div id="recent"><div class="empty">None yet.</div></div>
+<h2>Settings</h2>
+<div class="two"><div><label>Edition to price (old sets)</label><div class="seg" id="printing"><button data-v="1st">1st Edition</button><button data-v="unlimited">Unlimited</button></div></div>
+<div><label for="min">Hide cards worth less than ($)</label><input type="number" id="min" min="0" step="1" inputmode="decimal"></div></div>
+<h2>Sets being opened</h2>
+<input type="text" id="setq" placeholder="Add a set, for example gym heroes" autocomplete="off" aria-label="Add a set being opened"><div id="setresults"></div><div class="chips" id="focus"></div>
+<label style="display:flex;gap:8px;align-items:center;margin-top:8px;color:var(--paper);font-size:14px"><input type="checkbox" id="only" style="width:18px;height:18px"> Only name cards from these sets</label>
+<div class="empty">Optional, and the surest way to get names right for a box of one set. With the box unticked, any English card is named and these sets win when a picture exists in several.</div>
+<h2>Camera and OBS</h2>
+<label for="source">Camera source in OBS</label><select id="source"></select>
+<div style="margin-top:8px"><button id="add">Add the overlay to the scene that is live in OBS</button></div><div id="note"></div>
+<h2>Phone app</h2>
+<div class="row"><div class="t"><b id="phstate">–</b><span id="phsub">Point a phone at a card and see its slab and prices.</span></div><button id="phpage">Link and QR code</button><button id="phtoggle">Switch on</button></div>
+</main><script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const post=(u,b)=>fetch(u,{method:'POST',headers:{'Content-Type':'application/json','X-Card-Panel':'1'},body:JSON.stringify(b||{})}).then(async r=>{if(!r.ok)throw Error((await r.json().catch(()=>({}))).detail||('Error '+r.status));return r.json()});
+const money=v=>v==null?'no price':v>=100?'$'+Math.round(v).toLocaleString('en-US'):'$'+v.toFixed(2);
+const note=(t,bad)=>{$('#note').textContent=t;$('#note').style.color=bad?'#ff9a94':''};
+let S=null,sets=[],editingMin=false;
+const cardRow=(c,btn,extra,more)=>`<div class="row"><img src="/thumb/${encodeURIComponent(c.card_id||c.id)}" alt="" loading="lazy"><div class="t"><b>${esc(c.name)}</b><span>${esc(c.set)} · ${esc(c.number)}${extra?' · '+extra:''}</span></div>${more||''}<button data-show="${esc(c.card_id||c.id)}"${btn==='Again'?' data-again="1"':''}>${btn}</button></div>`;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-show]'),c=e.target.closest('[data-count]'),r=e.target.closest('[data-remove]');
+  if(b){b.disabled=true;post('/api/show',{id:b.dataset.show,again:b.dataset.again==='1'}).then(r=>note('Showing '+r.name)).catch(x=>note(x.message,true)).finally(()=>b.disabled=false)}
+  if(c){c.disabled=true;post('/api/session',{count:c.dataset.count}).then(()=>{note('Counted');tick()}).catch(x=>note(x.message,true)).finally(()=>c.disabled=false)}
+  if(r)post('/api/session',{remove:+r.dataset.remove}).then(tick)});
+$('#layers').onclick=e=>{const k=e.target.dataset.l;if(k&&S)post('/api/session',{layers:{[k]:!S.session.settings.layers[k]}}).then(tick)};
+$('#pknext').onclick=()=>post('/api/session',{next_pack:1}).then(tick);$('#pkprev').onclick=()=>S&&post('/api/session',{pack:Math.max(1,S.session.settings.pack-1)}).then(tick);
+for(const i of document.querySelectorAll('[data-info]'))i.onchange=()=>post('/api/session',{[i.dataset.info]:i.type==='number'?+i.value||0:i.value}).then(tick);
+let sure=0;$('#fresh').onclick=()=>{const b=$('#fresh');if(Date.now()-sure<4000){sure=0;post('/api/session',{reset:1}).then(tick)}else{sure=Date.now();b.className='sure';b.textContent='Tap again to clear the tally';setTimeout(()=>{if(sure){sure=0;b.className='';b.textContent='Start a new tally'}},4000)}};
+$('#hide').onclick=()=>post('/api/hide').then(()=>note('Slab hidden'));
+$('#auto').onclick=()=>post('/api/settings',{auto:!(S&&S.settings.auto)}).then(tick);
+$('#printing').onclick=e=>{const v=e.target.dataset.v;if(v)post('/api/settings',{printing:v}).then(tick)};
+$('#min').onfocus=()=>editingMin=true;$('#min').onchange=$('#min').onblur=()=>{editingMin=false;post('/api/settings',{min_usd:+$('#min').value||0}).then(tick)};
+$('#source').onchange=()=>post('/api/settings',{source:$('#source').value}).then(tick);
+$('#device').onchange=()=>{const d=$('#device');if(!d.value)return;const n=d.selectedOptions[0].textContent;d.blur();d.dataset.k='';$('#devnote').textContent='Switching to '+n+'…';post('/api/camera',{device:d.value}).then(()=>{d.dataset.k='';tick()}).catch(x=>{$('#devnote').textContent=x.message;d.dataset.k=''})};
+$('#devadd').onclick=()=>post('/api/camera',{add:1}).then(tick).catch(x=>note(x.message,true));
+$('#only').onchange=()=>post('/api/settings',{only:$('#only').checked}).then(tick);
+$('#add').onclick=()=>post('/api/obs/add_overlay').then(r=>note(r.msg)).catch(x=>note(x.message,true));
+$('#phpage').onclick=()=>window.open('/phone','_blank');$('#phtoggle').onclick=()=>post('/api/phone',{on:!(S&&S.phone.on)}).then(tick).catch(x=>note(x.message,true));
+let qt;$('#q').oninput=()=>{clearTimeout(qt);qt=setTimeout(async()=>{const q=$('#q').value.trim();if(q.length<2){$('#results').innerHTML='';return}
+  const r=await(await fetch('/api/search?q='+encodeURIComponent(q))).json();if($('#q').value.trim()!==q)return;
+  $('#results').innerHTML=r.length?r.map(c=>cardRow(c,'Show',c.year,`<button data-count="${esc(c.id)}">Count</button>`)).join(''):'<div class="empty">No card with that name.</div>'},140)};
+$('#setq').oninput=()=>{const q=$('#setq').value.trim().toLowerCase(),f=S?S.settings.focus:[];
+  $('#setresults').innerHTML=q.length<2?'':sets.filter(s=>!f.includes(s.id)&&(s.name+' '+s.year).toLowerCase().includes(q)).slice(0,8).map(s=>`<div class="row"><div class="t"><b>${esc(s.name)}</b><span>${esc(s.year)} · ${s.cards} cards</span></div><button data-set="${esc(s.id)}">Add</button></div>`).join('')};
+$('#setresults').onclick=e=>{const id=e.target.dataset.set;if(id)post('/api/settings',{focus:[...S.settings.focus,id]}).then(()=>{$('#setq').value='';$('#setresults').innerHTML='';tick()})};
+$('#focus').onclick=e=>{const id=e.target.dataset.drop;if(id)post('/api/settings',{focus:S.settings.focus.filter(x=>x!==id)}).then(tick)};
+async function tick(){let s;try{s=await(await fetch('/api/state')).json()}catch(e){$('#dot').className='dot';$('#obs').textContent='The card helper is not running';return}
+  S=s;const o=s.obs,ok=o.connected||s.feed==='page';$('#dot').className='dot'+(ok&&s.feed?' ok':'');
+  $('#phstate').textContent=s.phone.on?'On'+(s.phone.phones?' · '+s.phone.phones+(s.phone.phones===1?' phone':' phones')+' using it':''):s.phone.error?'Could not start: '+s.phone.error:'Off';$('#phtoggle').textContent=s.phone.on?'Switch off':'Switch on';
+  $('#obs').textContent=s.camera==='none'?'No stream camera (phone app only)':!o.on?'Test page camera':o.connected?'OBS connected':'OBS not connected';$('#cam').textContent=(o.picks?o.device_name||'not chosen':o.source)||(s.feed==='page'?'test page':'none');$('#fps').textContent=s.read_per_s;$('#ov').textContent=s.overlays?'on':'not loaded';
+  const p=$('#problem'),gone=o.picks&&o.device&&!o.devices.some(d=>d.id===o.device);let why='';
+  const dv=$('#device'),dk=JSON.stringify([o.connected,o.picks,o.device,o.devices]);if(dv.dataset.k!==dk&&document.activeElement!==dv){dv.dataset.k=dk;dv.disabled=!o.connected||!o.picks;
+    dv.innerHTML=!o.on?'<option>The camera does not come from OBS</option>':!o.connected?'<option>Waiting for OBS…</option>':!o.picks?`<option>${esc(o.source||'No camera in OBS yet')}</option>`:(o.device&&!gone?'':`<option value="">${gone?esc(o.device_name)+' (not connected)':'Choose a camera'}</option>`)+o.devices.map(d=>`<option value="${esc(d.id)}"${d.id===o.device?' selected':''}>${esc(d.name)}</option>`).join('');
+    $('#devnote').textContent=o.connected&&o.picks?'Changes the OBS source "'+o.source+'". Cameras you plug in are added to this list by themselves.':'';$('#devadd').style.display=o.connected&&!o.picks?'':'none'}
+  if(o.on&&!o.connected)why=/switched off/.test(o.error)?"OBS's WebSocket server is switched off. In OBS: Tools, WebSocket Server Settings, Enable WebSocket server.":'Waiting for OBS. Open OBS and this connects by itself.';
+  else if(o.on&&!o.source)why='There is no camera in OBS yet. Add one below.';else if(o.on&&o.picks&&!o.device)why='No camera is chosen. Choose one just below.';else if(o.on&&gone)why='The camera "'+o.device_name+'" is not connected. Plug it in, or choose another one just below.';else if(o.on&&o.error)why='OBS is not showing the camera source right now (is it in the scene that is live?).';else if(!s.overlays&&s.camera!=='none')why='The overlay is not in an OBS scene yet. Use the button under Camera and OBS.';
+  p.textContent=why;p.style.display=why?'block':'none';
+  const T=s.session,Z=T.settings;for(const b of $('#layers').children)b.className=Z.layers[b.dataset.l]?'on':'';
+  $('#pkline').textContent='Pack '+Z.pack+(Z.packs?' of '+Z.packs:'');$('#pksub').textContent=`${T.in_pack} ${T.in_pack===1?'card':'cards'} · ${money(T.pack_usd)} in this pack · ${T.count} ${T.count===1?'card':'cards'} · ${money(T.usd)} in all`;
+  if(!sure){$('#fresh').className='';$('#fresh').textContent='Start a new tally'}
+  for(const i of document.querySelectorAll('[data-info]'))if(document.activeElement!==i)i.value=Z[i.dataset.info]||'';
+  $('#tally').innerHTML=T.cards.slice(0,5).map(c=>`<div class="row"><img src="/thumb/${encodeURIComponent(c.card_id)}" alt="" loading="lazy"><div class="t"><b>${esc(c.name)}</b><span>Pack ${c.pack} · ${money(c.usd)}${c.by==='hand'?' · by hand':''}</span></div><button data-remove="${c.n}" aria-label="Take ${esc(c.name)} out of the tally">Remove</button></div>`).join('');
+  $('#auto').className=s.settings.auto?'on':'';$('#auto').textContent=s.settings.auto?'Auto: on':'Auto: off';
+  for(const b of $('#printing').children)b.className=b.dataset.v===s.settings.printing?'on':'';
+  if(!editingMin)$('#min').value=s.settings.min_usd||'';$('#only').checked=!!s.settings.only;
+  $('#seen').innerHTML=s.seen.length?s.seen.map(c=>cardRow(c,'Show',c.year)+(c.alts.length?`<div class="alt">Same picture in: ${c.alts.map(a=>`<button data-show="${esc(a.id)}">${esc(a.set)} ${esc(a.number)}</button>`).join('')}</div>`:'')).join(''):'<div class="empty">No card recognized at the moment.</div>';
+  $('#recent').innerHTML=s.recent.length?s.recent.map(r=>cardRow(r,'Again',money(r.usd)+' · '+(r.ago<60?r.ago+' s ago':Math.round(r.ago/60)+' min ago')+(r.by==='hand'?' · by hand':''))).join(''):'<div class="empty">None yet.</div>';
+  $('#focus').innerHTML=s.settings.focus.map(id=>{const x=sets.find(z=>z.id===id);return `<span class="chip">${esc(x?x.name:id)}<button data-drop="${esc(id)}" aria-label="Remove ${esc(x?x.name:id)}">×</button></span>`}).join('');
+  const sel=$('#source'),want=JSON.stringify(o.sources)+o.source;if(sel.dataset.k!==want&&document.activeElement!==sel){sel.dataset.k=want;
+    sel.innerHTML=(o.sources.length?'':'<option value="">OBS is not connected</option>')+o.sources.map(x=>`<option value="${esc(x.name)}"${x.name===o.source?' selected':''}>${esc(x.name)}${x.kind==='scene'?' (whole scene)':''}</option>`).join('')}
+  $('#add').disabled=!o.connected}
+fetch('/api/sets').then(r=>r.json()).then(x=>{sets=x;tick()});setInterval(tick,700);
+</script></body></html>

@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Steve Cards on your phone</title><style>
+:root{--ink:#14110f;--panel:#1f1b18;--line:#3a332d;--paper:#f6f1e3;--dim:#b3a998;--yellow:#ffd21f;--red:#e3262e;--green:#49c46b}
+*{box-sizing:border-box}html,body{margin:0;background:var(--ink);color:var(--paper);font:15px/1.45 -apple-system,"Helvetica Neue",Arial,sans-serif}
+main{max-width:620px;margin:0 auto;padding:22px 16px 40px}
+h1{font:800 30px/1.05 "Avenir Next Condensed",sans-serif;text-transform:uppercase;margin:0 0 10px}
+h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin:24px 0 8px;font-weight:700}
+#status{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:13.5px;color:var(--dim);padding:9px 12px;background:var(--panel);border-radius:8px}
+#status b{color:var(--paper);font-weight:600}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:6px}.dot.ok{background:var(--green)}
+#problem{margin-top:8px;padding:9px 12px;border-radius:8px;background:#40201f;color:#ffd9d6;font-size:13.5px;display:none}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:8px 14px;min-height:42px;font-weight:700}
+button:hover{border-color:var(--dim)}button:focus-visible{outline:2px solid var(--yellow);outline-offset:1px}button.go{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+ol{margin:0;padding-left:22px}li{margin:9px 0}li b{font-weight:650}
+.code{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:12px 0 4px}
+#qr{width:230px;height:230px;border-radius:12px;background:#fff;padding:6px;flex:none}#qr img{width:100%;height:100%;display:block}
+.code div.t{flex:1;min-width:220px}
+code{display:block;font:12.5px/1.4 Menlo,monospace;color:var(--dim);background:var(--panel);border-radius:8px;padding:8px 10px;word-break:break-all;margin:6px 0 8px;user-select:all}
+.btns{display:flex;gap:8px;flex-wrap:wrap}.dim{color:var(--dim);font-size:13.5px}
+#off{display:none}
+</style></head><body><main>
+<h1>Steve Cards on your phone</h1>
+<div id="status"><span><span class="dot" id="dot"></span><b id="state">Checking…</b></span><span>Phones using it now <b id="n">0</b></span><span id="last"></span></div>
+<div id="problem"></div>
+<div id="off"><p class="dim">The phone app is switched off. While it is off, nothing on this Mac answers phones.</p><button class="go" id="on">Switch the phone app on</button></div>
+<div id="live">
+<h2>Open it on a phone</h2>
+<ol>
+<li>Put the phone on <b>the same Wi-Fi as this Mac</b> (not a guest network).</li>
+<li>Point the phone's camera at this code and tap the link that appears.
+ <div class="code"><div id="qr"><img id="qrimg" alt="QR code holding the phone link"></div><div class="t"><div class="dim" id="which">The link uses this Mac's name on your network.</div><code id="url"></code>
+ <div class="btns"><button id="copy">Copy the link</button><button id="swap">Phone can't open it? Try the other code</button></div></div></div></li>
+<li>The first time, the phone warns that the connection is not private. That is because the certificate was made on this Mac, not bought from a company. On iPhone tap <b>Show Details</b>, then <b>visit this website</b>, then <b>Visit Website</b>. On Android tap <b>Advanced</b>, then <b>Proceed</b>.</li>
+<li><b>Allow the camera</b>, then hold a card in the frame.</li>
+</ol>
+<h2>A Home Screen icon</h2>
+<p class="dim">In the phone app tap the settings button (top right) and follow “Put it on your Home Screen”. On an iPhone the phone has to trust this Mac's certificate first, or the icon opens to a blank screen. The steps are listed there.</p>
+<h2>Good to know</h2>
+<p class="dim">The phone app works while this helper is running and the phone is on your Wi-Fi. Pictures from the phone are looked at on this Mac and never saved. Anyone who has the link can use it while on your Wi-Fi, so share it only with people you want to. A new link makes the old one stop working on every phone.</p>
+<div class="btns"><button id="new">Make a new link</button><button id="stop">Switch the phone app off</button></div>
+</div>
+</main><script>
+const $=s=>document.querySelector(s);let byIp=false,S=null,shown='';
+const post=b=>fetch('/api/phone',{method:'POST',headers:{'Content-Type':'application/json','X-Card-Panel':'1'},body:JSON.stringify(b)}).then(r=>r.json());
+function paint(s){S=s;$('#dot').className='dot'+(s.on?' ok':'');$('#state').textContent=s.on?'The phone app is on':'The phone app is off';$('#n').textContent=s.phones||0;
+  $('#last').innerHTML=s.last?`Last card <b></b> ${s.last.ago<60?s.last.ago+' s ago':Math.round(s.last.ago/60)+' min ago'}`:'';if(s.last)$('#last b').textContent=s.last.name;
+  $('#problem').style.display=s.error?'block':'none';$('#problem').textContent=s.error?'The phone app could not start: '+s.error:'';
+  $('#off').style.display=s.on?'none':'block';$('#live').style.display=s.on?'block':'none';if(!s.on)return;
+  if(byIp&&!s.link_ip)byIp=false;const url=byIp?s.link_ip:s.link;$('#swap').style.display=s.link_ip?'':'none';
+  $('#which').textContent=byIp?"The link uses this Mac's network address. It changes if your router gives the Mac a new address.":"The link uses this Mac's name on your network.";
+  if(url!==shown){shown=url;$('#url').textContent=url;$('#qrimg').src='/api/phone/qr.svg?ip='+(byIp?1:0)+'&t='+Date.now()}}
+async function tick(){try{paint(await(await fetch('/api/phone')).json())}catch(e){$('#dot').className='dot';$('#state').textContent='The card helper is not running'}}
+$('#on').onclick=()=>post({on:true}).then(paint);$('#stop').onclick=()=>post({on:false}).then(paint);
+$('#new').onclick=()=>{if(confirm('Make a new link? Every phone using the old one will have to scan the new code.'))post({new_link:true}).then(paint)};
+$('#swap').onclick=()=>{byIp=!byIp;$('#swap').textContent=byIp?'Back to the first code':"Phone can't open it? Try the other code";paint(S)};
+$('#copy').onclick=()=>navigator.clipboard.writeText(shown).then(()=>{$('#copy').textContent='Copied';setTimeout(()=>$('#copy').textContent='Copy the link',1500)});
+tick();setInterval(tick,2000);
+</script></body></html>

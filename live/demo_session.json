@@ -1,0 +1,18 @@
+{
+ "settings": {
+  "layers": {
+   "pack": true,
+   "totals": true,
+   "strip": true,
+   "board": false
+  },
+  "name": "STEVEWILLDOIT",
+  "opening": "",
+  "packs": 36,
+  "pack_size": 11,
+  "pause": 0.0,
+  "pack": 1
+ },
+ "cards": [],
+ "touched": 0
+}

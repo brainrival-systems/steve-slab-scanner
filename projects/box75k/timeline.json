@@ -1,0 +1,4266 @@
+[
+ {
+  "card_id": "gym1-88",
+  "name": "Misty's Seel",
+  "t_in": 0.1,
+  "t_out": 0.5,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 5,
+  "strength": 21,
+  "best_t": 0.2,
+  "quad": [
+   [
+    941,
+    414
+   ],
+   [
+    1079,
+    502
+   ],
+   [
+    902,
+    715
+   ],
+   [
+    776,
+    608
+   ]
+  ],
+  "area": 0.021,
+  "art_match": 0.73,
+  "number": "88",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Water"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 5.18,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87543
+  },
+  "graded": {
+   "grade9": {
+    "usd": 35.72,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 217.83,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.2,
+  "score_parts": {
+   "value": 3.1,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-88.png",
+  "start": 0.15,
+  "dur": 1.25,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/001_Misty-s-Seel_d7263063.mov"
+ },
+ {
+  "name": "Lt. Surge's Spearow",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-83",
+  "t_in": 1,
+  "t_out": 1.9,
+  "box": [
+   600,
+   380,
+   1010,
+   860
+  ],
+  "number": "83",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Colorless"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 3.42,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 86869
+  },
+  "graded": {
+   "grade9": {
+    "usd": 31.84,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 149.19,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3,
+  "score_parts": {
+   "value": 2.6,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-83.png",
+  "start": 1.24,
+  "dur": 1.25,
+  "side": "right",
+  "late": 0.24,
+  "covers_card": 0,
+  "clip": "clips/002_Lt-Surge-s-Spearow_0e05ee3e.mov"
+ },
+ {
+  "card_id": "gym1-96",
+  "name": "Sabrina's Venonat",
+  "t_in": 2,
+  "t_out": 2.9,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 8,
+  "strength": 11,
+  "best_t": 2,
+  "quad": [
+   [
+    907,
+    450
+   ],
+   [
+    1014,
+    539
+   ],
+   [
+    881,
+    704
+   ],
+   [
+    766,
+    647
+   ]
+  ],
+  "area": 0.0146,
+  "art_match": 0.06,
+  "why": "kept by hand",
+  "number": "96",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 5.6,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88891
+  },
+  "graded": {
+   "grade9": {
+    "usd": 48.02,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 268,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.2,
+  "score_parts": {
+   "value": 3.1,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-96.png",
+  "start": 2.33,
+  "dur": 1.48,
+  "side": "right",
+  "late": 0.33,
+  "covers_card": 0,
+  "clip": "clips/003_Sabrina-s-Venonat_892a6bda.mov"
+ },
+ {
+  "name": "Sabrina's Gengar",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-14",
+  "t_in": 3.6,
+  "t_out": 7,
+  "box": [
+   860,
+   250,
+   1400,
+   900
+  ],
+  "number": "14",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Holo Rare",
+  "types": [
+   "Psychic"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 1249.5,
+   "kind": "market",
+   "key": "1st-edition-holofoil",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88874
+  },
+  "graded": {
+   "grade9": {
+    "usd": 3700,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 62227.32,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 8.6,
+  "score_parts": {
+   "value": 8.6,
+   "rarity": 7,
+   "icon": 10,
+   "vintage": 10
+  },
+  "score": 8.6,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-14.png",
+  "start": 3.65,
+  "dur": 3.2,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/004_Sabrina-s-Gengar_d889183f.mov"
+ },
+ {
+  "card_id": "gym1-69",
+  "name": "Brock's Onix",
+  "t_in": 219.6,
+  "t_out": 222.1,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 10,
+  "strength": 14,
+  "best_t": 220.8,
+  "quad": [
+   [
+    1259,
+    954
+   ],
+   [
+    888,
+    902
+   ],
+   [
+    949,
+    553
+   ],
+   [
+    1213,
+    584
+   ]
+  ],
+  "area": 0.0553,
+  "art_match": 0.96,
+  "number": "69",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fighting"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 8.69,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83975
+  },
+  "graded": {
+   "grade9": {
+    "usd": 128.28,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 706.46,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.5,
+  "score_parts": {
+   "value": 3.6,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-69.png",
+  "start": 219.65,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/005_Brock-s-Onix_3032bea4.mov"
+ },
+ {
+  "card_id": "gym1-65",
+  "name": "Blaine's Vulpix",
+  "t_in": 222.5,
+  "t_out": 223.9,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 2,
+  "strength": 30,
+  "best_t": 222.5,
+  "quad": [
+   [
+    824,
+    913
+   ],
+   [
+    760,
+    626
+   ],
+   [
+    1078,
+    582
+   ],
+   [
+    1166,
+    811
+   ]
+  ],
+  "area": 0.0438,
+  "art_match": 0.97,
+  "number": "65",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fire"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 10.52,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83885
+  },
+  "graded": {
+   "grade9": {
+    "usd": 58.09,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 426,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.6,
+  "score_parts": {
+   "value": 3.8,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.6,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-65.png",
+  "start": 222.55,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/006_Blaine-s-Vulpix_457dbc92.mov"
+ },
+ {
+  "card_id": "gym1-74",
+  "name": "Brock's Zubat",
+  "t_in": 226.5,
+  "t_out": 229.9,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 25,
+  "strength": 71,
+  "best_t": 227,
+  "quad": [
+   [
+    1078,
+    610
+   ],
+   [
+    1214,
+    439
+   ],
+   [
+    1407,
+    676
+   ],
+   [
+    1303,
+    863
+   ]
+  ],
+  "area": 0.0322,
+  "art_match": 0.91,
+  "number": "74",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 3.57,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83989
+  },
+  "graded": {
+   "grade9": {
+    "usd": 30,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 106.9,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.1,
+  "score_parts": {
+   "value": 2.7,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.1,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-74.png",
+  "start": 226.55,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/007_Brock-s-Zubat_9f7076bb.mov"
+ },
+ {
+  "card_id": "gym1-90",
+  "name": "Misty's Staryu",
+  "t_in": 229.3,
+  "t_out": 232.4,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 23,
+  "strength": 37,
+  "best_t": 231.3,
+  "quad": [
+   [
+    751,
+    175
+   ],
+   [
+    1033,
+    150
+   ],
+   [
+    1181,
+    595
+   ],
+   [
+    912,
+    667
+   ]
+  ],
+  "area": 0.0659,
+  "art_match": 0.82,
+  "number": "90",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Water"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 3.67,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87547
+  },
+  "graded": {
+   "grade9": {
+    "usd": 30,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 178.26,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.1,
+  "score_parts": {
+   "value": 2.7,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.1,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-90.png",
+  "start": 229.35,
+  "dur": 2.26,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.01,
+  "clip": "clips/008_Misty-s-Staryu_09dbb2db.mov"
+ },
+ {
+  "card_id": "gym1-125",
+  "name": "Sabrina's Gaze",
+  "t_in": 231.4,
+  "t_out": 234.4,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 23,
+  "strength": 46,
+  "best_t": 232.4,
+  "quad": [
+   [
+    839,
+    469
+   ],
+   [
+    1145,
+    400
+   ],
+   [
+    1303,
+    862
+   ],
+   [
+    1001,
+    982
+   ]
+  ],
+  "area": 0.0786,
+  "art_match": 0.95,
+  "number": "125",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [],
+  "category": "Trainer",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 5.25,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88873
+  },
+  "graded": {
+   "grade9": {
+    "usd": 48.73,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 769.81,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.2,
+  "score_parts": {
+   "value": 3.1,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-125.png",
+  "start": 231.45,
+  "dur": 2.36,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/009_Sabrina-s-Gaze_1fc3fd0a.mov"
+ },
+ {
+  "card_id": "gym1-79",
+  "name": "Erika's Tangela",
+  "t_in": 233.6,
+  "t_out": 236.5,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 29,
+  "strength": 59,
+  "best_t": 235.2,
+  "quad": [
+   [
+    833,
+    595
+   ],
+   [
+    1125,
+    516
+   ],
+   [
+    1338,
+    970
+   ],
+   [
+    1038,
+    1116
+   ]
+  ],
+  "area": 0.0809,
+  "art_match": 0.95,
+  "number": "79",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 4.87,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 85306
+  },
+  "graded": {
+   "grade9": {
+    "usd": 30,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 108.51,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.2,
+  "score_parts": {
+   "value": 3,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-79.png",
+  "start": 233.65,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/010_Erika-s-Tangela_d3bc08a8.mov"
+ },
+ {
+  "card_id": "gym1-26",
+  "name": "Erika's Victreebel",
+  "t_in": 236.6,
+  "t_out": 239.5,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 24,
+  "strength": 74,
+  "best_t": 237.2,
+  "quad": [
+   [
+    899,
+    569
+   ],
+   [
+    1163,
+    514
+   ],
+   [
+    1337,
+    953
+   ],
+   [
+    1075,
+    1068
+   ]
+  ],
+  "area": 0.0667,
+  "art_match": 0.91,
+  "number": "26",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Rare",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 25.67,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 85308
+  },
+  "graded": {
+   "grade9": {
+    "usd": 119.5,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 128.8,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 5,
+  "score_parts": {
+   "value": 4.7,
+   "rarity": 5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-26.png",
+  "start": 236.65,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/011_Erika-s-Victreebel_df910019.mov"
+ },
+ {
+  "card_id": "gym1-117",
+  "name": "Sabrina's ESP",
+  "t_in": 239.3,
+  "t_out": 240.3,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 7,
+  "strength": 15,
+  "best_t": 240.1,
+  "quad": [
+   [
+    877,
+    437
+   ],
+   [
+    1185,
+    380
+   ],
+   [
+    1358,
+    845
+   ],
+   [
+    1042,
+    950
+   ]
+  ],
+  "area": 0.0802,
+  "art_match": 0.62,
+  "number": "117",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [],
+  "category": "Trainer",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 18.36,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88869
+  },
+  "graded": {
+   "grade9": {
+    "usd": 59,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 349.99,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 4.2,
+  "score_parts": {
+   "value": 4.3,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 4.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-117.png",
+  "start": 239.35,
+  "dur": 1.56,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/012_Sabrina-s-ESP_828e7b4a.mov"
+ },
+ {
+  "card_id": "gym1-53",
+  "name": "Misty's Poliwhirl",
+  "t_in": 240.7,
+  "t_out": 242.3,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 16,
+  "strength": 74,
+  "best_t": 241.4,
+  "quad": [
+   [
+    830,
+    353
+   ],
+   [
+    1139,
+    303
+   ],
+   [
+    1307,
+    750
+   ],
+   [
+    989,
+    843
+   ]
+  ],
+  "area": 0.0765,
+  "art_match": 0.98,
+  "number": "53",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [
+   "Water"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 12.05,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87537
+  },
+  "graded": {
+   "grade9": {
+    "usd": 52.5,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 192.92,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 4,
+  "score_parts": {
+   "value": 3.9,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 4,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-53.png",
+  "start": 240.75,
+  "dur": 1.96,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/013_Misty-s-Poliwhirl_16adad0f.mov"
+ },
+ {
+  "card_id": "gym1-43",
+  "name": "Erika's Exeggcute",
+  "t_in": 242.5,
+  "t_out": 243.3,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 9,
+  "strength": 40,
+  "best_t": 243.2,
+  "quad": [
+   [
+    772,
+    392
+   ],
+   [
+    1061,
+    327
+   ],
+   [
+    1262,
+    735
+   ],
+   [
+    980,
+    851
+   ]
+  ],
+  "area": 0.0685,
+  "art_match": 0.93,
+  "number": "43",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 7.08,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 85292
+  },
+  "graded": {
+   "grade9": {
+    "usd": 34.38,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 63.17,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.8,
+  "score_parts": {
+   "value": 3.4,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.8,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-43.png",
+  "start": 242.55,
+  "dur": 1.66,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/014_Erika-s-Exeggcute_85b793b4.mov"
+ },
+ {
+  "card_id": "gym1-131",
+  "name": "Psychic Energy",
+  "t_in": 244,
+  "t_out": 245,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 10,
+  "strength": 14,
+  "best_t": 244,
+  "quad": [
+   [
+    923,
+    327
+   ],
+   [
+    1187,
+    293
+   ],
+   [
+    1367,
+    697
+   ],
+   [
+    1101,
+    786
+   ]
+  ],
+  "area": 0.0605,
+  "art_match": 0.98,
+  "number": "131",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Psychic"
+  ],
+  "category": "Energy",
+  "illustrator": "Keiji Kinebuchi",
+  "raw": {
+   "usd": 2.01,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88415
+  },
+  "graded": {
+   "grade9": {
+    "usd": 18.36,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 779.05,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 2.8,
+  "score_parts": {
+   "value": 2.1,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 2.8,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-131.png",
+  "start": 244.05,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/015_Psychic-Energy_a6581458.mov"
+ },
+ {
+  "card_id": "gym1-94",
+  "name": "Sabrina's Mr. Mime",
+  "t_in": 281,
+  "t_out": 284.1,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 20,
+  "strength": 47,
+  "best_t": 281.7,
+  "quad": [
+   [
+    964,
+    736
+   ],
+   [
+    992,
+    458
+   ],
+   [
+    1311,
+    546
+   ],
+   [
+    1328,
+    800
+   ]
+  ],
+  "area": 0.0441,
+  "art_match": 0.9,
+  "number": "94",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Psychic"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 8.98,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88884
+  },
+  "graded": {
+   "grade9": {
+    "usd": 45,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 181.48,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.5,
+  "score_parts": {
+   "value": 3.6,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-94.png",
+  "start": 281.05,
+  "dur": 2.16,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/016_Sabrina-s-Mr-Mime_08cf31a8.mov"
+ },
+ {
+  "card_id": "gym1-81",
+  "name": "Lt. Surge's Pikachu",
+  "t_in": 283,
+  "t_out": 292.2,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 72,
+  "strength": 59,
+  "best_t": 285.1,
+  "quad": [
+   [
+    742,
+    569
+   ],
+   [
+    1109,
+    267
+   ],
+   [
+    1610,
+    794
+   ],
+   [
+    1326,
+    1196
+   ]
+  ],
+  "area": 0.1826,
+  "art_match": 0.82,
+  "number": "81",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Lightning"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 32.61,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 86859
+  },
+  "graded": {
+   "grade9": {
+    "usd": 151.67,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 1958.18,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 5.5,
+  "score_parts": {
+   "value": 4.9,
+   "rarity": 1,
+   "icon": 10,
+   "vintage": 10
+  },
+  "score": 5.5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-81.png",
+  "start": 283.05,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/017_Lt-Surge-s-Pikachu_6a565fbb.mov"
+ },
+ {
+  "name": "Blaine's Vulpix",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-65",
+  "t_in": 293.6,
+  "t_out": 296,
+  "box": [
+   1000,
+   0,
+   1500,
+   480
+  ],
+  "number": "65",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fire"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 10.52,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83885
+  },
+  "graded": {
+   "grade9": {
+    "usd": 58.09,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 426,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.6,
+  "score_parts": {
+   "value": 3.8,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.6,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-65.png",
+  "start": 293.65,
+  "dur": 2.56,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/018_Blaine-s-Vulpix_7fb2c88d.mov"
+ },
+ {
+  "card_id": "gym1-90",
+  "name": "Misty's Staryu",
+  "t_in": 296,
+  "t_out": 299,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 22,
+  "strength": 27,
+  "best_t": 297.7,
+  "quad": [
+   [
+    948,
+    655
+   ],
+   [
+    1120,
+    494
+   ],
+   [
+    1404,
+    797
+   ],
+   [
+    1262,
+    991
+   ]
+  ],
+  "area": 0.0498,
+  "art_match": 0.11,
+  "why": "kept by hand",
+  "number": "90",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Water"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 3.67,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87547
+  },
+  "graded": {
+   "grade9": {
+    "usd": 30,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 178.26,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.1,
+  "score_parts": {
+   "value": 2.7,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.1,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-90.png",
+  "start": 296.05,
+  "dur": 2.46,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.05,
+  "clip": "clips/019_Misty-s-Staryu_804fb8ad.mov"
+ },
+ {
+  "card_id": "gym1-95",
+  "name": "Sabrina's Slowpoke",
+  "t_in": 298.3,
+  "t_out": 300.2,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 19,
+  "strength": 63,
+  "best_t": 299.2,
+  "quad": [
+   [
+    848,
+    671
+   ],
+   [
+    1045,
+    472
+   ],
+   [
+    1387,
+    784
+   ],
+   [
+    1234,
+    1029
+   ]
+  ],
+  "area": 0.0673,
+  "art_match": 0.98,
+  "number": "95",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Psychic"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 8.92,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88889
+  },
+  "graded": {
+   "grade9": {
+    "usd": 106.54,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 391.73,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.5,
+  "score_parts": {
+   "value": 3.6,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-95.png",
+  "start": 298.35,
+  "dur": 2.26,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/020_Sabrina-s-Slowpoke_c2859c1e.mov"
+ },
+ {
+  "card_id": "gym1-23",
+  "name": "Brock's Sandslash",
+  "t_in": 300.4,
+  "t_out": 302.1,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 18,
+  "strength": 37,
+  "best_t": 301.3,
+  "quad": [
+   [
+    948,
+    514
+   ],
+   [
+    1139,
+    355
+   ],
+   [
+    1451,
+    680
+   ],
+   [
+    1299,
+    884
+   ]
+  ],
+  "area": 0.0579,
+  "art_match": 0.97,
+  "number": "23",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Rare",
+  "types": [
+   "Fighting"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 24.4,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83983
+  },
+  "graded": {
+   "grade9": {
+    "usd": 36.73,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 325,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 4.9,
+  "score_parts": {
+   "value": 4.6,
+   "rarity": 5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 4.9,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-23.png",
+  "start": 300.45,
+  "dur": 1.96,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/021_Brock-s-Sandslash_dd891668.mov"
+ },
+ {
+  "card_id": "gym1-55",
+  "name": "Misty's Seaking",
+  "t_in": 302.2,
+  "t_out": 304,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 17,
+  "strength": 69,
+  "best_t": 302.8,
+  "quad": [
+   [
+    889,
+    548
+   ],
+   [
+    1068,
+    392
+   ],
+   [
+    1371,
+    697
+   ],
+   [
+    1229,
+    898
+   ]
+  ],
+  "area": 0.0531,
+  "art_match": 0.97,
+  "number": "55",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [
+   "Water"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 9.24,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87542
+  },
+  "graded": {
+   "grade9": {
+    "usd": 38.99,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 94.28,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.8,
+  "score_parts": {
+   "value": 3.6,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.8,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-55.png",
+  "start": 302.25,
+  "dur": 2.06,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.01,
+  "clip": "clips/022_Misty-s-Seaking_e7866e24.mov"
+ },
+ {
+  "card_id": "gym1-38",
+  "name": "Brock's Geodude",
+  "t_in": 304.1,
+  "t_out": 305.9,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 18,
+  "strength": 33,
+  "best_t": 304.7,
+  "quad": [
+   [
+    694,
+    673
+   ],
+   [
+    861,
+    499
+   ],
+   [
+    1168,
+    782
+   ],
+   [
+    1051,
+    994
+   ]
+  ],
+  "area": 0.0515,
+  "art_match": 0.76,
+  "number": "38",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [
+   "Fighting"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 5.2,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83963
+  },
+  "graded": {
+   "grade9": {
+    "usd": 28.78,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 193.98,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.6,
+  "score_parts": {
+   "value": 3.1,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.6,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-38.png",
+  "start": 304.15,
+  "dur": 2.26,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.04,
+  "clip": "clips/023_Brock-s-Geodude_2b48de4c.mov"
+ },
+ {
+  "card_id": "gym1-49",
+  "name": "Erika's Weepinbell",
+  "t_in": 306.2,
+  "t_out": 307.1,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 10,
+  "strength": 18,
+  "best_t": 307.1,
+  "quad": [
+   [
+    714,
+    579
+   ],
+   [
+    846,
+    458
+   ],
+   [
+    1107,
+    679
+   ],
+   [
+    1009,
+    834
+   ]
+  ],
+  "area": 0.0316,
+  "art_match": 0.9,
+  "number": "49",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 4.48,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 85311
+  },
+  "graded": {
+   "grade9": {
+    "usd": 34.99,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 401.14,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.5,
+  "score_parts": {
+   "value": 2.9,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-49.png",
+  "start": 306.25,
+  "dur": 1.56,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.03,
+  "clip": "clips/024_Erika-s-Weepinbell_14c1133e.mov"
+ },
+ {
+  "card_id": "gym1-127",
+  "name": "Fighting Energy",
+  "t_in": 307.6,
+  "t_out": 308.6,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 8,
+  "strength": 19,
+  "best_t": 308.5,
+  "quad": [
+   [
+    724,
+    565
+   ],
+   [
+    869,
+    430
+   ],
+   [
+    1125,
+    672
+   ],
+   [
+    1009,
+    828
+   ]
+  ],
+  "area": 0.0349,
+  "art_match": 0.56,
+  "number": "127",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fighting"
+  ],
+  "category": "Energy",
+  "illustrator": "Keiji Kinebuchi",
+  "raw": {
+   "usd": 2.27,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 85435
+  },
+  "graded": {
+   "grade9": {
+    "usd": 13.66,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 69.5,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 2.8,
+  "score_parts": {
+   "value": 2.2,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 2.8,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-127.png",
+  "start": 307.65,
+  "dur": 1.86,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/025_Fighting-Energy_aeba5489.mov"
+ },
+ {
+  "card_id": "gym1-89",
+  "name": "Misty's Shellder",
+  "t_in": 309.3,
+  "t_out": 310.4,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 12,
+  "strength": 15,
+  "best_t": 310,
+  "quad": [
+   [
+    787,
+    569
+   ],
+   [
+    908,
+    451
+   ],
+   [
+    1158,
+    668
+   ],
+   [
+    1062,
+    810
+   ]
+  ],
+  "area": 0.0285,
+  "art_match": 0.63,
+  "number": "89",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Water"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 4.06,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87545
+  },
+  "graded": {
+   "grade9": {
+    "usd": 15.82,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 250,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.1,
+  "score_parts": {
+   "value": 2.8,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.1,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-89.png",
+  "start": 309.35,
+  "dur": 1.164,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/026_Misty-s-Shellder_8dd157d1.mov"
+ },
+ {
+  "name": "Brock's Zubat",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-74",
+  "t_in": 367.4,
+  "t_out": 368.1,
+  "number": "74",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 3.57,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83989
+  },
+  "graded": {
+   "grade9": {
+    "usd": 30,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 106.9,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.1,
+  "score_parts": {
+   "value": 2.7,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.1,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-74.png",
+  "start": 367.45,
+  "dur": 1.25,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/027_Brock-s-Zubat_d0f453f8.mov"
+ },
+ {
+  "name": "Brock's Rhyhorn",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-70",
+  "t_in": 368.2,
+  "t_out": 369.4,
+  "number": "70",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fighting"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 2.49,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83980
+  },
+  "graded": {
+   "grade9": {
+    "usd": 30.52,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 148.14,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 2.9,
+  "score_parts": {
+   "value": 2.3,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 2.9,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-70.png",
+  "start": 368.54,
+  "dur": 1.27,
+  "side": "left",
+  "late": 0.34,
+  "covers_card": 0.07,
+  "clip": "clips/028_Brock-s-Rhyhorn_3e0a309a.mov"
+ },
+ {
+  "card_id": "gym1-64",
+  "name": "Blaine's Tauros",
+  "t_in": 369.6,
+  "t_out": 372,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 16,
+  "strength": 27,
+  "best_t": 370.6,
+  "quad": [
+   [
+    686,
+    743
+   ],
+   [
+    712,
+    356
+   ],
+   [
+    1316,
+    392
+   ],
+   [
+    1408,
+    771
+   ]
+  ],
+  "area": 0.122,
+  "art_match": 0.59,
+  "number": "64",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Colorless"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 4.96,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83884
+  },
+  "graded": {
+   "grade9": {
+    "usd": 32.5,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 350,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.2,
+  "score_parts": {
+   "value": 3,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-64.png",
+  "start": 369.65,
+  "dur": 2.26,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.07,
+  "clip": "clips/029_Blaine-s-Tauros_51001744.mov"
+ },
+ {
+  "card_id": "gym1-67",
+  "name": "Brock's Mankey",
+  "t_in": 371.7,
+  "t_out": 373.5,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 19,
+  "strength": 61,
+  "best_t": 372.2,
+  "quad": [
+   [
+    669,
+    757
+   ],
+   [
+    750,
+    353
+   ],
+   [
+    1356,
+    422
+   ],
+   [
+    1363,
+    837
+   ]
+  ],
+  "area": 0.1295,
+  "art_match": 0.86,
+  "number": "67",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fighting"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 3.59,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83971
+  },
+  "graded": {
+   "grade9": {
+    "usd": 27.52,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 141.25,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.1,
+  "score_parts": {
+   "value": 2.7,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.1,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-67.png",
+  "start": 371.75,
+  "dur": 2.26,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.09,
+  "clip": "clips/030_Brock-s-Mankey_86f95936.mov"
+ },
+ {
+  "card_id": "gym1-75",
+  "name": "Erika's Bellsprout",
+  "t_in": 373.8,
+  "t_out": 375.8,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 19,
+  "strength": 23,
+  "best_t": 374.7,
+  "quad": [
+   [
+    693,
+    845
+   ],
+   [
+    695,
+    491
+   ],
+   [
+    1214,
+    506
+   ],
+   [
+    1300,
+    837
+   ]
+  ],
+  "area": 0.0929,
+  "art_match": 0.9,
+  "number": "75",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 2.78,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 85284
+  },
+  "graded": {
+   "grade9": {
+    "usd": 27,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 229.95,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 2.9,
+  "score_parts": {
+   "value": 2.4,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 2.9,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-75.png",
+  "start": 373.85,
+  "dur": 2.26,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.08,
+  "clip": "clips/031_Erika-s-Bellsprout_194cf838.mov"
+ },
+ {
+  "card_id": "gym1-80",
+  "name": "Lt. Surge's Magnemite",
+  "t_in": 375.9,
+  "t_out": 378.3,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 19,
+  "strength": 38,
+  "best_t": 376.8,
+  "quad": [
+   [
+    760,
+    731
+   ],
+   [
+    762,
+    338
+   ],
+   [
+    1330,
+    379
+   ],
+   [
+    1418,
+    749
+   ]
+  ],
+  "area": 0.1121,
+  "art_match": 0.97,
+  "number": "80",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Lightning"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 3.26,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 86857
+  },
+  "graded": {
+   "grade9": {
+    "usd": 28.27,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 292.04,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3,
+  "score_parts": {
+   "value": 2.6,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-80.png",
+  "start": 375.95,
+  "dur": 2.16,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.07,
+  "clip": "clips/032_Lt-Surge-s-Magnemite_fc813fff.mov"
+ },
+ {
+  "card_id": "gym1-2",
+  "name": "Brock's Rhydon",
+  "t_in": 377.9,
+  "t_out": 382.1,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 29,
+  "strength": 29,
+  "best_t": 378,
+  "quad": [
+   [
+    614,
+    823
+   ],
+   [
+    607,
+    441
+   ],
+   [
+    1167,
+    446
+   ],
+   [
+    1265,
+    796
+   ]
+  ],
+  "area": 0.1071,
+  "art_match": 0.66,
+  "number": "2",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Holo Rare",
+  "types": [
+   "Fighting"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 145.74,
+   "kind": "market",
+   "key": "1st-edition-holofoil",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83978
+  },
+  "graded": {
+   "grade9": {
+    "usd": 333,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 4127.48,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 6.2,
+  "score_parts": {
+   "value": 6.4,
+   "rarity": 7,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 6.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-2.png",
+  "start": 377.95,
+  "dur": 2.86,
+  "side": "right",
+  "late": 0.05,
+  "covers_card": 0.05,
+  "clip": "clips/033_Brock-s-Rhydon_aaba6315.mov"
+ },
+ {
+  "card_id": "gym1-118",
+  "name": "Secret Mission",
+  "t_in": 380.6,
+  "t_out": 384,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 28,
+  "strength": 26,
+  "best_t": 382.1,
+  "quad": [
+   [
+    651,
+    627
+   ],
+   [
+    642,
+    222
+   ],
+   [
+    1197,
+    287
+   ],
+   [
+    1273,
+    639
+   ]
+  ],
+  "area": 0.1066,
+  "art_match": 0.84,
+  "number": "118",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [],
+  "category": "Trainer",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 7.18,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 89035
+  },
+  "graded": {
+   "grade9": {
+    "usd": 46.2,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 147.9,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.8,
+  "score_parts": {
+   "value": 3.4,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.8,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-118.png",
+  "start": 380.65,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.06,
+  "clip": "clips/034_Secret-Mission_08c7903b.mov"
+ },
+ {
+  "card_id": "gym1-39",
+  "name": "Brock's Golbat",
+  "t_in": 383.5,
+  "t_out": 386.9,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 20,
+  "strength": 63,
+  "best_t": 384.4,
+  "quad": [
+   [
+    617,
+    842
+   ],
+   [
+    592,
+    461
+   ],
+   [
+    1153,
+    400
+   ],
+   [
+    1253,
+    754
+   ]
+  ],
+  "area": 0.1082,
+  "art_match": 0.91,
+  "number": "39",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 5.9,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83966
+  },
+  "graded": {
+   "grade9": {
+    "usd": 24,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 89.42,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.7,
+  "score_parts": {
+   "value": 3.2,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.7,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-39.png",
+  "start": 383.55,
+  "dur": 1.86,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.14,
+  "clip": "clips/035_Brock-s-Golbat_dcb3d1ed.mov"
+ },
+ {
+  "card_id": "gym1-36",
+  "name": "Blaine's Kangaskhan",
+  "t_in": 385.2,
+  "t_out": 386.5,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 14,
+  "strength": 54,
+  "best_t": 385.4,
+  "quad": [
+   [
+    651,
+    758
+   ],
+   [
+    639,
+    401
+   ],
+   [
+    1180,
+    414
+   ],
+   [
+    1279,
+    742
+   ]
+  ],
+  "area": 0.0965,
+  "art_match": 0.97,
+  "number": "36",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [
+   "Colorless"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 11.87,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83871
+  },
+  "graded": {
+   "grade9": {
+    "usd": 54.46,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 699.5,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 4,
+  "score_parts": {
+   "value": 3.9,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 4,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-36.png",
+  "start": 385.25,
+  "dur": 1.86,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.1,
+  "clip": "clips/036_Blaine-s-Kangaskhan_72e617a2.mov"
+ },
+ {
+  "card_id": "gym1-132",
+  "name": "Water Energy",
+  "t_in": 386.9,
+  "t_out": 387.7,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 5,
+  "strength": 11,
+  "best_t": 387.7,
+  "quad": [
+   [
+    700,
+    664
+   ],
+   [
+    685,
+    347
+   ],
+   [
+    1202,
+    343
+   ],
+   [
+    1262,
+    634
+   ]
+  ],
+  "area": 0.0793,
+  "art_match": 0.86,
+  "number": "132",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Water"
+  ],
+  "category": "Energy",
+  "illustrator": "Keiji Kinebuchi",
+  "raw": {
+   "usd": 2.7,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 90503
+  },
+  "graded": {
+   "grade9": {
+    "usd": 13,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 58.37,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 2.9,
+  "score_parts": {
+   "value": 2.4,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 2.9,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-132.png",
+  "start": 386.95,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.08,
+  "clip": "clips/037_Water-Energy_ff6522b0.mov"
+ },
+ {
+  "card_id": "gym1-67",
+  "name": "Brock's Mankey",
+  "t_in": 421.7,
+  "t_out": 438.7,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 135,
+  "strength": 45,
+  "best_t": 425.6,
+  "quad": [
+   [
+    1222,
+    221
+   ],
+   [
+    1665,
+    318
+   ],
+   [
+    1412,
+    847
+   ],
+   [
+    1065,
+    695
+   ]
+  ],
+  "area": 0.1079,
+  "art_match": 0.84,
+  "number": "67",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fighting"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 3.59,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83971
+  },
+  "graded": {
+   "grade9": {
+    "usd": 27.52,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 141.25,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.1,
+  "score_parts": {
+   "value": 2.7,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.1,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-67.png",
+  "start": 421.75,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0.03,
+  "clip": "clips/038_Brock-s-Mankey_1ce3163b.mov"
+ },
+ {
+  "name": "Erika's Bellsprout",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-75",
+  "t_in": 425.3,
+  "t_out": 427.6,
+  "number": "75",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 2.78,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 85284
+  },
+  "graded": {
+   "grade9": {
+    "usd": 27,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 229.95,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 2.9,
+  "score_parts": {
+   "value": 2.4,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 2.9,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-75.png",
+  "start": 425.35,
+  "dur": 2.6,
+  "side": "right",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/039_Erika-s-Bellsprout_d2e55d28.mov"
+ },
+ {
+  "card_id": "gym1-91",
+  "name": "Sabrina's Abra",
+  "t_in": 429.6,
+  "t_out": 430.6,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 6,
+  "strength": 12,
+  "best_t": 430.2,
+  "quad": [
+   [
+    844,
+    242
+   ],
+   [
+    1054,
+    263
+   ],
+   [
+    1005,
+    658
+   ],
+   [
+    827,
+    579
+   ]
+  ],
+  "area": 0.0351,
+  "art_match": 0.92,
+  "number": "91",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Psychic"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 5.82,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88863
+  },
+  "graded": {
+   "grade9": {
+    "usd": 52.31,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 300,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.3,
+  "score_parts": {
+   "value": 3.2,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.3,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-91.png",
+  "start": 429.65,
+  "dur": 2.6,
+  "side": "right",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/040_Sabrina-s-Abra_cb30cb99.mov"
+ },
+ {
+  "card_id": "gym1-85",
+  "name": "Misty's Goldeen",
+  "t_in": 433.1,
+  "t_out": 437.7,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 35,
+  "strength": 53,
+  "best_t": 435.9,
+  "quad": [
+   [
+    1056,
+    86
+   ],
+   [
+    1456,
+    206
+   ],
+   [
+    1201,
+    731
+   ],
+   [
+    884,
+    575
+   ]
+  ],
+  "area": 0.1018,
+  "art_match": 0.96,
+  "number": "85",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Water"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 3.03,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87529
+  },
+  "graded": {
+   "grade9": {
+    "usd": 40,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 252.5,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3,
+  "score_parts": {
+   "value": 2.5,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-85.png",
+  "start": 433.15,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/041_Misty-s-Goldeen_0d9f1c33.mov"
+ },
+ {
+  "card_id": "gym1-61",
+  "name": "Blaine's Charmander",
+  "t_in": 437.9,
+  "t_out": 443.3,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 42,
+  "strength": 75,
+  "best_t": 440.8,
+  "quad": [
+   [
+    1074,
+    23
+   ],
+   [
+    1517,
+    25
+   ],
+   [
+    1321,
+    670
+   ],
+   [
+    924,
+    549
+   ]
+  ],
+  "area": 0.1236,
+  "art_match": 0.93,
+  "number": "61",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fire"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 13.91,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83862
+  },
+  "graded": {
+   "grade9": {
+    "usd": 72.85,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 644.66,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 4.3,
+  "score_parts": {
+   "value": 4.1,
+   "rarity": 1,
+   "icon": 6,
+   "vintage": 10
+  },
+  "score": 4.3,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-61.png",
+  "start": 437.95,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/042_Blaine-s-Charmander_9c18bc11.mov"
+ },
+ {
+  "card_id": "gym1-122",
+  "name": "Energy Flow",
+  "t_in": 443.1,
+  "t_out": 445.5,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 12,
+  "strength": 32,
+  "best_t": 443.3,
+  "quad": [
+   [
+    768,
+    342
+   ],
+   [
+    1065,
+    369
+   ],
+   [
+    935,
+    903
+   ],
+   [
+    658,
+    782
+   ]
+  ],
+  "area": 0.0717,
+  "art_match": 0.76,
+  "number": "122",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [],
+  "category": "Trainer",
+  "illustrator": "Keiji Kinebuchi",
+  "raw": {
+   "usd": 1.01,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 85213
+  },
+  "graded": {
+   "grade9": {
+    "usd": 23.31,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 160.54,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 2.5,
+  "score_parts": {
+   "value": 1.4,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 2.5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-122.png",
+  "start": 443.15,
+  "dur": 2.6,
+  "side": "right",
+  "late": 0.05,
+  "covers_card": 0.04,
+  "clip": "clips/043_Energy-Flow_366335de.mov"
+ },
+ {
+  "card_id": "gym1-33",
+  "name": "Rocket's Snorlax",
+  "t_in": 446.1,
+  "t_out": 450.6,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 24,
+  "strength": 106,
+  "best_t": 449.8,
+  "quad": [
+   [
+    789,
+    96
+   ],
+   [
+    1450,
+    133
+   ],
+   [
+    1273,
+    1149
+   ],
+   [
+    618,
+    939
+   ]
+  ],
+  "area": 0.3053,
+  "art_match": 0.89,
+  "number": "33",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Rare",
+  "types": [
+   "Colorless"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Shin-ichi Yoshida",
+  "raw": {
+   "usd": 220.53,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88795
+  },
+  "graded": {
+   "grade9": {
+    "usd": 637,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 5776.41,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 6.9,
+  "score_parts": {
+   "value": 6.8,
+   "rarity": 5,
+   "icon": 8,
+   "vintage": 10
+  },
+  "score": 6.9,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-33.png",
+  "start": 446.15,
+  "dur": 3.2,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/044_Rocket-s-Snorlax_378bb98b.mov"
+ },
+ {
+  "card_id": "gym1-48",
+  "name": "Erika's Weepinbell",
+  "t_in": 450.4,
+  "t_out": 450.9,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 6,
+  "strength": 93,
+  "best_t": 450.7,
+  "quad": [
+   [
+    546,
+    106
+   ],
+   [
+    964,
+    106
+   ],
+   [
+    797,
+    889
+   ],
+   [
+    403,
+    743
+   ]
+  ],
+  "area": 0.1443,
+  "art_match": 0.73,
+  "number": "48",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 16,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 85310
+  },
+  "graded": {
+   "grade9": {
+    "usd": 84.56,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 124.02,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 4.1,
+  "score_parts": {
+   "value": 4.2,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 4.1,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-48.png",
+  "start": 450.45,
+  "dur": 2.6,
+  "side": "right",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/045_Erika-s-Weepinbell_069e9f76.mov"
+ },
+ {
+  "name": "Misty's Wrath",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-114",
+  "t_in": 453.6,
+  "t_out": 454.9,
+  "box": [
+   780,
+   200,
+   1130,
+   480
+  ],
+  "number": "114",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [],
+  "category": "Trainer",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 34.18,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87554
+  },
+  "graded": {
+   "grade9": {
+    "usd": 83.13,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 1251.26,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 4.5,
+  "score_parts": {
+   "value": 5,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 4.5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-114.png",
+  "start": 453.65,
+  "dur": 1.56,
+  "side": "right",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/046_Misty-s-Wrath_409b1432.mov"
+ },
+ {
+  "name": "Brock's Training Method",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-106",
+  "t_in": 455,
+  "t_out": 456.9,
+  "box": [
+   780,
+   200,
+   1200,
+   600
+  ],
+  "number": "106",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Uncommon",
+  "types": [],
+  "category": "Trainer",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 4.16,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83985
+  },
+  "graded": {
+   "grade9": {
+    "usd": 37,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 86,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.5,
+  "score_parts": {
+   "value": 2.8,
+   "rarity": 2.5,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-106.png",
+  "start": 455.05,
+  "dur": 2.16,
+  "side": "right",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/047_Brock-s-Training-Method_619c5ec1.mov"
+ },
+ {
+  "name": "Lightning Energy",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-130",
+  "t_in": 457,
+  "t_out": 458.5,
+  "box": [
+   810,
+   340,
+   1210,
+   680
+  ],
+  "number": "130",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [],
+  "category": "Energy",
+  "illustrator": "Keiji Kinebuchi",
+  "raw": {
+   "usd": 2.38,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 86757
+  },
+  "graded": {
+   "grade9": {
+    "usd": 11,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 205,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 2.9,
+  "score_parts": {
+   "value": 2.3,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 2.9,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-130.png",
+  "start": 457.05,
+  "dur": 2.6,
+  "side": "right",
+  "late": 0.05,
+  "covers_card": 0.03,
+  "clip": "clips/048_Lightning-Energy_cfbea59f.mov"
+ },
+ {
+  "name": "Blaine's Charmander",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-61",
+  "t_in": 475.5,
+  "t_out": 489.5,
+  "number": "61",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fire"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 13.91,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83862
+  },
+  "graded": {
+   "grade9": {
+    "usd": 72.85,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 644.66,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 4.3,
+  "score_parts": {
+   "value": 4.1,
+   "rarity": 1,
+   "icon": 6,
+   "vintage": 10
+  },
+  "score": 4.3,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-61.png",
+  "start": 475.55,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/049_Blaine-s-Charmander_9c18bc11.mov"
+ },
+ {
+  "name": "Brock's Sandshrew",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-71",
+  "t_in": 503.4,
+  "t_out": 504.9,
+  "box": [
+   790,
+   170,
+   1110,
+   580
+  ],
+  "number": "71",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fighting"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 5.01,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83981
+  },
+  "graded": {
+   "grade9": {
+    "usd": 45.49,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 291.63,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.2,
+  "score_parts": {
+   "value": 3,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-71.png",
+  "start": 503.45,
+  "dur": 2.6,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/050_Brock-s-Sandshrew_d019f1e2.mov"
+ },
+ {
+  "card_id": "gym1-10",
+  "name": "Misty's Tentacruel",
+  "t_in": 523.9,
+  "t_out": 527.5,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 19,
+  "strength": 39,
+  "best_t": 527.3,
+  "quad": [
+   [
+    974,
+    510
+   ],
+   [
+    1214,
+    463
+   ],
+   [
+    1294,
+    824
+   ],
+   [
+    1022,
+    855
+   ]
+  ],
+  "area": 0.0448,
+  "art_match": 0.63,
+  "number": "10",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Holo Rare",
+  "types": [
+   "Water"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 96.63,
+   "kind": "market",
+   "key": "1st-edition-holofoil",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87552
+  },
+  "graded": {
+   "grade9": {
+    "usd": 257.4,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 3519.94,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 6.1,
+  "score_parts": {
+   "value": 6,
+   "rarity": 7,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 6.1,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-10.png",
+  "start": 523.95,
+  "dur": 3.2,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/051_Misty-s-Tentacruel_27206e2e.mov"
+ },
+ {
+  "card_id": "gym1-63",
+  "name": "Blaine's Ponyta",
+  "t_in": 614.2,
+  "t_out": 614.4,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 3,
+  "strength": 13,
+  "best_t": 614.3,
+  "quad": [
+   [
+    998,
+    387
+   ],
+   [
+    1140,
+    494
+   ],
+   [
+    923,
+    719
+   ],
+   [
+    787,
+    577
+   ]
+  ],
+  "area": 0.0268,
+  "art_match": 0.3,
+  "why": "kept by hand",
+  "number": "63",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fire"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 7.51,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83877
+  },
+  "graded": {
+   "grade9": {
+    "usd": 33.25,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 221.64,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.4,
+  "score_parts": {
+   "value": 3.4,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.4,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-63.png",
+  "start": 614.25,
+  "dur": 1.25,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/052_Blaine-s-Ponyta_119e8e33.mov"
+ },
+ {
+  "name": "Blaine's Gamble",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-121",
+  "t_in": 615,
+  "t_out": 615.9,
+  "box": [
+   600,
+   380,
+   1010,
+   860
+  ],
+  "number": "121",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [],
+  "category": "Trainer",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 1.55,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83867
+  },
+  "graded": {
+   "grade9": {
+    "usd": 22.93,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 288.96,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 2.7,
+  "score_parts": {
+   "value": 1.8,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 2.7,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-121.png",
+  "start": 615.34,
+  "dur": 1.25,
+  "side": "right",
+  "late": 0.34,
+  "covers_card": 0,
+  "clip": "clips/053_Blaine-s-Gamble_5ea2d4ce.mov"
+ },
+ {
+  "card_id": "gym1-73",
+  "name": "Brock's Vulpix",
+  "t_in": 616,
+  "t_out": 617,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 11,
+  "strength": 29,
+  "best_t": 616.4,
+  "quad": [
+   [
+    874,
+    398
+   ],
+   [
+    1009,
+    476
+   ],
+   [
+    835,
+    699
+   ],
+   [
+    707,
+    595
+   ]
+  ],
+  "area": 0.0209,
+  "art_match": 0.79,
+  "number": "73",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Fire"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 8.89,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 83987
+  },
+  "graded": {
+   "grade9": {
+    "usd": 73,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 271.9,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.5,
+  "score_parts": {
+   "value": 3.6,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.5,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-73.png",
+  "start": 616.43,
+  "dur": 1.1,
+  "side": "right",
+  "late": 0.43,
+  "covers_card": 0,
+  "clip": "clips/054_Brock-s-Vulpix_ff7979d7.mov"
+ },
+ {
+  "card_id": "gym1-88",
+  "name": "Misty's Seel",
+  "t_in": 617.3,
+  "t_out": 617.8,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 5,
+  "strength": 25,
+  "best_t": 617.3,
+  "quad": [
+   [
+    972,
+    416
+   ],
+   [
+    1114,
+    509
+   ],
+   [
+    930,
+    728
+   ],
+   [
+    798,
+    609
+   ]
+  ],
+  "area": 0.0227,
+  "art_match": 0.41,
+  "why": "kept by hand",
+  "number": "88",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Water"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 5.18,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 87543
+  },
+  "graded": {
+   "grade9": {
+    "usd": 35.72,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 217.83,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.2,
+  "score_parts": {
+   "value": 3.1,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-88.png",
+  "start": 617.37,
+  "dur": 1.25,
+  "side": "right",
+  "late": 0.07,
+  "covers_card": 0,
+  "clip": "clips/055_Misty-s-Seel_ebbaed7e.mov"
+ },
+ {
+  "name": "Lt. Surge's Spearow",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-83",
+  "t_in": 618.2,
+  "t_out": 619,
+  "box": [
+   600,
+   380,
+   1010,
+   860
+  ],
+  "number": "83",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Colorless"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Atsuko Nishida",
+  "raw": {
+   "usd": 3.42,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 86869
+  },
+  "graded": {
+   "grade9": {
+    "usd": 31.84,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 149.19,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3,
+  "score_parts": {
+   "value": 2.6,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-83.png",
+  "start": 618.46,
+  "dur": 1.25,
+  "side": "right",
+  "late": 0.26,
+  "covers_card": 0,
+  "clip": "clips/056_Lt-Surge-s-Spearow_0e05ee3e.mov"
+ },
+ {
+  "card_id": "gym1-96",
+  "name": "Sabrina's Venonat",
+  "t_in": 619.1,
+  "t_out": 620.1,
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "matches": 10,
+  "strength": 13,
+  "best_t": 619.5,
+  "quad": [
+   [
+    910,
+    460
+   ],
+   [
+    1040,
+    538
+   ],
+   [
+    889,
+    758
+   ],
+   [
+    770,
+    657
+   ]
+  ],
+  "area": 0.0188,
+  "art_match": 0.91,
+  "number": "96",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Common",
+  "types": [
+   "Grass"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 5.6,
+   "kind": "market",
+   "key": "1st-edition",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88891
+  },
+  "graded": {
+   "grade9": {
+    "usd": 48.02,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 268,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 3.2,
+  "score_parts": {
+   "value": 3.1,
+   "rarity": 1,
+   "icon": 3,
+   "vintage": 10
+  },
+  "score": 3.2,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-96.png",
+  "start": 619.55,
+  "dur": 1.46,
+  "side": "right",
+  "late": 0.45,
+  "covers_card": 0,
+  "clip": "clips/057_Sabrina-s-Venonat_d61cecc9.mov"
+ },
+ {
+  "name": "Sabrina's Gengar",
+  "printing": "1st",
+  "steve_score": null,
+  "keep": true,
+  "why": "added by hand",
+  "card_id": "gym1-14",
+  "t_in": 620.8,
+  "t_out": 624.2,
+  "box": [
+   860,
+   250,
+   1400,
+   900
+  ],
+  "number": "14",
+  "set_total": 132,
+  "set": "Gym Heroes",
+  "year": "2000",
+  "rarity": "Holo Rare",
+  "types": [
+   "Psychic"
+  ],
+  "category": "Pokemon",
+  "illustrator": "Ken Sugimori",
+  "raw": {
+   "usd": 1249.5,
+   "kind": "market",
+   "key": "1st-edition-holofoil",
+   "source": "TCGplayer",
+   "as_of": "2026-12-19",
+   "product": 88874
+  },
+  "graded": {
+   "grade9": {
+    "usd": 3700,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   },
+   "psa10": {
+    "usd": 62227.32,
+    "source": "PriceCharting",
+    "as_of": "2026-12-19"
+   }
+  },
+  "score_auto": 8.6,
+  "score_parts": {
+   "value": 8.6,
+   "rarity": 7,
+   "icon": 10,
+   "vintage": 10
+  },
+  "score": 8.6,
+  "score_by": "auto",
+  "art": "/Users/jamescurtis/Desktop/steve-slab-scanner/cache/art_gym1-14.png",
+  "start": 620.85,
+  "dur": 3.2,
+  "side": "left",
+  "late": 0.05,
+  "covers_card": 0,
+  "clip": "clips/058_Sabrina-s-Gengar_d889183f.mov"
+ }
+]

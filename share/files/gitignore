@@ -1,0 +1,9 @@
+config/engine.env
+*.env
+cache/
+live/logs/
+live/settings.json
+live/session.json
+__pycache__/
+.venv/
+.DS_Store
